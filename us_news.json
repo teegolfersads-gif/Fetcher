@@ -1,70 +1,130 @@
 {
-  "fetched_at": "2026-12-22T12:15:05.719695+00:00",
+  "fetched_at": "2026-12-22T19:29:51.219745+00:00",
   "stories": [
     {
-      "headline": "Republicans bid farewell to their majorities in Congress \u2014 possibly for a very long time - Politico",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTVM5dU5KQkxsOWtFRGU2QWd4TTlSVW9JbDl1MDNfYl9lX3k4OGlDSTUta1UtaE9yRWl6d2ZJd2oxM3BkLVd3ZWMzd0FKblhocXZJTDNMaS1TRTRpZ0g2VzlaUG40RjBNTmpJVHNWakV4YXZiVW1weGJ4cTlwWGhQTmtjQlY1VGU1MVE?oc=5",
-      "published_at": "Tue, 22 Dec 2026 09:45:00 GMT"
+      "headline": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5",
+      "published_at": "Tue, 22 Dec 2026 18:13:00 GMT"
+    },
+    {
+      "headline": "Top Senate Democrat summons Hegseth to testify about Iran war on Jan. 12 - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnhuWTBsdWNIZDc3OGIyaHNLVDZpcjZzSkx2aEdfbGRSS19ibjYwMGNLYlRSNmxsUUUwMnAzR0hCQlh4T1k2NjJWNHdxVFlCNXNuWmpEOEx1VnlSRGlmanpRdThlZjBTS3hnbUo3clJDbmw1ZUNJR19qaHNvZWlWZA?oc=5",
+      "published_at": "Tue, 22 Dec 2026 16:32:00 GMT"
+    },
+    {
+      "headline": "Trump bets old laws can contain new AI threats - Axios",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFdQZVEwdXZzb3g5ZzZ2TEVvWkQzUTEwaEpXNkZ0Z3Q3SDJaamxxNnFVeEQ0WEQ0TzJqSWVnZVVFSTQ3Y2l6cHJkVjNaaEtkbVRBa0RuNThNdEpjYkN6dG13ZnYza2ZWXzlpNUpQNmJ5Y0R5ckJ0ZmJZM3pOOHIxSg?oc=5",
+      "published_at": "Tue, 22 Dec 2026 17:12:01 GMT"
+    },
+    {
+      "headline": "A Beloved College Is Closing. It Won\u2019t Be the Last. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMzJHOElXMlhnSWpocWpqSzRRYUpZT2xVRmFYVGxpMWpjTm9QMGRnNThEbVRFOVBNdW9rLVh2bnQyeVFfdWxreFZrTUJGaTctZ21hNEFYREhRdFdZR1VnamkxNDF0amVrcGpiNWFPRnc1NGNKV292QmczVk9BMW9fWWxra0NWajR4TS1MVmZKTFJvaEMyd2pTbXpNazExWXZYalFlQmRtcXR3bGpXMUE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 11:00:11 GMT"
+    },
+    {
+      "headline": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdFYtVTdmeTU0VV93OVlDZHpRQmtNd0Y0UzlCbWVNTEFPN3hCZ0dpdk44VUluVVZvNEwyVC1KNTFzU0ZlS2tZWjdpOXB2Q2JZVDBOZk45enhaM3pLd0NvMTZzR2NrT2pxcUlzeldDU0paQ1RsS1NIb2MtQVU0Rm1OdFhHdldWZ9IBiwFBVV95cUxNNUtIYkl1RnlBMnlMUVFZcXpmSDkyYkhyZ3hoWExmMmJ3c1VuQzVJbDNGUTZEcm94cEY1bmd4eGlacFQ0SnFjNFdnNDV3ZGtaYmNWb0FrTkhDYkUyc29hX3gyVkZDaGxDR1NTYVplYkxMWFVlVXhWQmxWbGdlUGpZUzN0WFlCajlHazJJ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "headline": "Israel\u2019s Eisenkot to meet with Trump, and how healthcare for service members fell into chaos: Morning Rundown - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGhCWGRLUnk5N3lVOFoycWhPNU5VQkZQTlVzejRUb0tnNzhtOGNFaXBnRnVqcjE4QmZfWUpETkNqMG5kV3dGX21lLUpHbWJ4Rkl0QlM5Y2Rzd3Brc0JlcVp3MWZ6bTNGQWcwYlctUmZEcjJOZTBSbVZ2d1BiZEY0MVlTMTRVM3F1dGZvdjFINGJ2ZnlQa3JYTUcyNUtFdw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 12:16:03 GMT"
+    },
+    {
+      "headline": "JD Vance shows he\u2019s not the alpha dog the right is looking for - CNN",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jZkRzQVp0eFdRZXQ5elk5VlQ4NWpUSG9BRldlbWhpXzNQLXc3UFBfRzA1UjNyQmlzcFdUd09sNTVMN0NnWS1RdEdJY3VjWGlMOEVuU2xzUURFeDItdHNEODhDbzU2NlJ3OUt6OGdWb3hzdw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 11:00:21 GMT"
+    },
+    {
+      "headline": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg?oc=5",
+      "published_at": "Tue, 22 Dec 2026 18:19:00 GMT"
+    },
+    {
+      "headline": "Lauren Boebert debuts Cameo account hours after resigning from Congress - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTEFyaF85YVJkcjNkUzgzQmpjTlBibmd4bXhqeTVXXzRSaVBHMUFPQ3JhTVBPZGFsOHBBbmhqSVc1Rm9idWRXdDhITzBVYzEzQzg4UFp3ckRBaU1tREtTdVVhb1JVSUtBMmpzYmRKOF83c0x1Y3IwY3FLS2R2MEFFSERIaw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 16:29:00 GMT"
+    },
+    {
+      "headline": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 17:45:24 GMT"
+    },
+    {
+      "headline": "SEA Airport addresses backlash from weather-related ground stop, flight cancelations - KIRO 7 News Seattle",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbTk5ODc4QWs2SGNvNWZXaWxKcFBndWY2WjBFa29XRllCajZBUXEtaG9EWTgySWtYX2dmUWM5ak5BN3F4NzhnYURpcEdqOGZSenYyTGJlenhUOTlsRVJ0X3IyejRzUFY3ZXk3dXA4VGh0S2VWeUJSamFDelkxLVRRZlVRODBid2RyS3cxcVo4S2d0X2c3Uk1UUG11WEdFMUVuMElEeHU4azB6MXprVHRIdURUbmNzR0JvbHVaYndScGkxWlhocmxHS1QzcVhsdTMzNlBmTTNvWFdPYnPSAe8BQVVfeXFMT01IQ2RiREROYlBPMXVTdlVUN01aNzNTU3dsTEZSRTh0SlpUMWd1dG1NT2ppUE9TTjFoSzlfTmFPX3N6dS1QMkdwMHo4Qm5IbE5iU1ptS3hUSzZRMHFEOW56MzFfTjMzYmozanpuUzVNMTJtUHhaYUFpSzViMWtSNUo0MkNlOVNpeUlpZlVzLU5vTWlZcXNLRENPZ1lQb3Zjdjh4Skk0UlB5RUp6UzVzeko3anNHeFhvWVRwODBVRlVEWTRYcmVMeTIwMGNVdC1ZMlpyWEdubVpFbTk3X2ZMcUJNUmVrVDVGOFBoclFUTTg?oc=5",
+      "published_at": "Tue, 22 Dec 2026 03:33:00 GMT"
+    },
+    {
+      "headline": "California faces more destructive king tides, peaking over holiday weekend - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTXhfdXg3SUFOaVA3cmJHeGpRNkFwVzlKTS10dU1xTEVJTkpwNzVvQ3NLUGh1Z09HY2pqbDFxQ1VBMHhJbFY4NGJmQ21TZS1abzVLWGc3QTF3Wmh2cUVRaTZ2eU9TQXBRUm1ablpqSV9LTVRLRkU2Q3hsWnBWWXJmVlU2R0FVdm5jWVVyaERyektmQQ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 16:24:00 GMT"
+    },
+    {
+      "headline": "Georgia judge overturns a Democrat\u2019s state House victory, narrowing the party\u2019s majority - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2R4NG5CeVRoOXBxZTNFd0NPNDRfYUZxTDBnMENPTXZ5S0ZLNnpydlFTZWZOQ1J6NTZlUkdtZEZENFpnNkZKODYwazRMNm1heVdpUHo0ZU1ublJjYXVzTFFTTVdYUXlBbUNTOGRtU3M1MmJwQl9RQjlzUjE2RjVOS1hoek1QV3dnT19RMGdtQzRmaDJmcVdkdG9pcE94S2dDQnp6WTNfanc3WVJWd0pCZEVYNkxBUHRnZHplM3B6U1NKaVJndlE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 18:18:46 GMT"
+    },
+    {
+      "headline": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction - NPR",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5",
+      "published_at": "Tue, 22 Dec 2026 13:30:00 GMT"
+    },
+    {
+      "headline": "Growing bloc of House Republicans urges Congress to return to pass NDAA - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRjMwUGQ2X2NOR05vaHdxaENBb3dzQWtxOGNMNTA4eGp4Q01EYkMzQVdFYTFmTVlROEtQS1NjeXVsa3VhSUwxaERmT2o4NWM3ZVRmeWJDSVVSclJXZ2NydWFZR0xSc1VBeFh6b1VtbEhQRDc1dGNiN0F2MzF3SDFLNVRINjFWSVlpbkHSAY8BQVVfeXFMTmotVlB5RWljN2w1bTNCdGVfQ0hTNVBJMUpxbVdCU2lFRno1R2lfZlh6bG5SalFoMXRrLXJ5WFJjWFF2VWkzcFlreHpsR19aVEVkZ2dxYTJXWDBDc3BrVlFPZlRmQUFyTXBRWkxDS2pqcTNib3ZmRHROOGcwM21pQ2FHWHBYSkNpYkNFM2hDakE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 16:42:00 GMT"
+    },
+    {
+      "headline": "Christmas week storm brings South threat of strong tornadoes - The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZTFnMmFxU3B4ZnREM3NiUVhpcnBXeTVXS3Bpd0NPZUx0ajZDVE9FZmtxaTdOLU1XUFd0UVZyRGcxWVQ0N1p4cm9kMG5WUENsUzZlWG1ZWUtCMDk5WUVxUXBXX29FNENXZkVVR3o0NTVTbmNMbVBlQjVxUkNzbEkzd2U5SXJlSEdkQ0E?oc=5",
+      "published_at": "Tue, 22 Dec 2026 15:52:00 GMT"
+    },
+    {
+      "headline": "Heavy rain and flooding concerns on Christmas Eve - WMTW",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGpPSXhDUllRS2ROS0hPakNCX0RFcGExX3pxdk5Zb3pRR0FGT1FObklXZTZTd01vVUlRTVIzcVV3bHZ2bHFUSGRFTWpaRlZFLWpvZjRhWC1ibE9Id0JMMm5aZ01LWkkxMHV2WHNHTGpFNFNRU0dQWDNKSXlnaFg4Z2pIajd6clRnUWliMkNqMFZPWmd5aTVFa0J0b212Zw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 15:32:00 GMT"
+    },
+    {
+      "headline": "First Warning Weather: A cold front on the way bringing potential severe weather - KXAN Austin",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1FyQzVqb0R1T2o0TUJwYlhkaGZCNGRSNE43Z2VtX1RWSTZkVXZ1N19HOEg2UVNSWXJWT3Zyd2NQQzRDS001SU9GRkxfb0YwYU51TS1xckMyeVVtRTlHTE1jd0NraVBqaGNZOEpTamNNMTdPTTNYcDU4c1dlYUlGM25oT1pVRWwyMkxId2lGZVl1SGc?oc=5",
+      "published_at": "Tue, 22 Dec 2026 12:15:17 GMT"
+    },
+    {
+      "headline": "SantaCon Organizer Pleads Guilty to a Tax Crime. But the Party Goes On. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNWRXQkcxSVhNRHcxbUJlLUdkTFQ0SnhqQnVIUlFpU2lscEZmN1ZIcE9hdjBuQ2ZreThJZnljMEowMUo0Y1Utc3JNaGhKbjFLNHdxeThOS3JGb2pXWXNOYXpaTElObzh1d2dTZmk4RUNwV2hYaFEyQWJmTVNPcUtEcFIxV21fZi15Q0ZWMnJB?oc=5",
+      "published_at": "Tue, 22 Dec 2026 17:28:55 GMT"
+    },
+    {
+      "headline": "Exclusive / Sen. Joni Ernst\u2019s final mission: Replace the US defense secretary - Semafor",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM3d4R1BScjlSRndCSDJFV21WSkVJR3E0SzZmemtCcTJXcTJxejE2ZUxray1pUDBRbUpIR1czNVpXMlI2bXBMX1BHN3otbHV2TzhpRXZxN1lnTHIzVEVpX0NabTVxNmZERUdEYXNzam4tQ1QyRmlobUlobl9WdGxab2pOdTZ5aWVZMW5NNUpMc1lTOEdPZG0xTg?oc=5",
+      "published_at": "Tue, 22 Dec 2026 11:31:00 GMT"
+    },
+    {
+      "headline": "Judge recommends Luigi Mangione serve prison sentence in Maryland - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWZSc1NZcm9SckxrN3hKOGVDNXY5dl8yVlhfSXlEN3BpMlctN0hfN0xWa0VOQTZLZ0pHMDBuNzZ6TEFoSERCUTdJbGFvSU40bzNFWXNhVHNUZlhNbEFVTVViZnJuV2p6amFOR0FjUDA4Y1VpcTRIQlZKX00xT2s1RVMxcHpxT1dMdHp4ZlF4eHJKdnpNX0s3bHBOYzEzNWhHSF93eWhuTk1WNXU5MGtpWG53?oc=5",
+      "published_at": "Tue, 22 Dec 2026 14:01:32 GMT"
+    },
+    {
+      "headline": "Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS25YWXByaTVYNTl3bkNMUDhWS3AxS1phRXVBaVowR2dPSjhFRWJqOUIwbTk3VlptVzRHOU8xd0lGdGdSVlpjQUc0MW4tUW1TZmJfdlQyLTJ5SjlDdVhDUWpxRGRTdE5na0taVWwyLWJkMlBucldfRjMzTUJoblVZenc0SXdId0wzNFdULWln?oc=5",
+      "published_at": "Tue, 22 Dec 2026 16:58:09 GMT"
+    },
+    {
+      "headline": "'This is completely unprecedented': Legal expert weighs in on Rubio's directive about Somali refugees - MPR News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONG9PMDQtYzNWX20zRTdDd0RVR3QzVU52T19RcVpLMXJjX3BCcXBHQk5RU1RZUEViVmEtazFFdTRMZHhqaVhUTFk2bkJJY1NqTldVUkFCbU05RFBFcVFuenNpeTJ3dWRUR0xPYmY0dkdhY2RvcmFuNzBxY29DbDY5THQzZ3NiRm00QnNVRjVpRFV4d1BIRWxYZnJOVmJQU1ZmVEVWT0JFVnk?oc=5",
+      "published_at": "Tue, 22 Dec 2026 14:20:00 GMT"
     },
     {
       "headline": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle\u2019s airport - AP News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFdtSFctR2hhWlR4N3o0b0lsUEJxc2tKZ2l4TG5UaFd1VW5KZWJNOVVvNm85clljdlBraVdpRXk3bUFGbEFQUWk0Sk5pLWw1S0FnVTZXZ0J2Z3lhV2xmUUtzMTdpOWpJWnM4WXIzcnpVRVZlYlA0ak5KUDJYMnNqOURycHE2dmRSY1dGR09BS1d2ejBFMHlQblMzNll2ZjRQQU8wUmx3?oc=5",
-      "published_at": "Tue, 22 Dec 2026 04:24:00 GMT"
+      "published_at": "Tue, 22 Dec 2026 11:37:00 GMT"
     },
     {
-      "headline": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
-      "published_at": "Tue, 22 Dec 2026 03:36:05 GMT"
-    },
-    {
-      "headline": "Former Trump aide tests if online popularity can support a presidential bid - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVDRGUUdfMW0tN2xWMGlvQlpyNDFJM1NYdnhrSUpPdmpmcUI5NGlFeEd3SXdsV282cU83a3puWklIdkVWZG1TbElOQ3g4SFFza0RYOG5vRXhoeV9kSWJiT3dmbm4yQjc4RTVyT2Vpd2x4NzVxQXVhdHNKTFVxU3lwSm9XSHdPODNBYVBYZDJZZEdnU0MyVEFEZlJrYUJBa3E3eGI0aXJYM0UzNms?oc=5",
-      "published_at": "Tue, 22 Dec 2026 05:19:00 GMT"
-    },
-    {
-      "headline": "I Watched What Happened to J.D. Vance This Weekend All Too Closely. Everyone Has It Wrong. - Slate",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY2hVR0pLOUhwbmtJdEFzRlNXNUJyRkFhYnlLVTI0UXNnZTgwQ2NSSXRvZnRpZGkwM212YnJkMngyTkpLZ1JGUVpWVS04azZ6MlFocDdOTmR0V2J3WUxRenZhRmN2cVlTbVZlZFJ1cklFYjc1ZTVOc1BCMkk0clg5eWhfeGkzVEUwcldqaF8zaVItTE0?oc=5",
-      "published_at": "Mon, 21 Dec 2026 21:48:00 GMT"
-    },
-    {
-      "headline": "Ex-Olympian moves to sue Trump administration over reflecting pool \u2018smear campaign\u2019 - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMzZRRVA1WW5JajJNQy1JOTFWeXlPMDZzcVAzYXVlR05FM3hoQm00dExzN09uYkhYYnR4bzBJNGx5T1NXVVJDdG9BRmx4anBNVkM4MXdzb2pOelRrUGE3VzZSOFFTZHBDM0Zoekl1Y3NxX3hrWHpNdGhHVDZKcnBsMDJseHIwOUZhZ3Z0LURvc3Y?oc=5",
-      "published_at": "Mon, 21 Dec 2026 22:02:00 GMT"
-    },
-    {
-      "headline": "Former U.S. ambassador who admitted to spying for Cuba agrees to be stripped of American citizenship - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLa0ZxV0pkdWZWa3B5dy1ZSUZPWGFacGhmTHd2blExdWM4QlpZYkQ1cTZseGFhLXl0cWtRMHFqTkxiVlQweGhQZ2haNnFDV0ZuTjBPUUVlc2hTajk0RncwZ0dUMGpSRG9TWGx6VlNUMWZQMHUyU0JpaUMyaWIzQQ?oc=5",
-      "published_at": "Tue, 22 Dec 2026 03:35:37 GMT"
-    },
-    {
-      "headline": "Trump Administration To Sell Red Cross Headquarters To His Library Foundation At Steep Discount\u2014Drawing Backlash - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWTExT2FxN1hNRmRCRDJPb0hNOVd1eTdXU2ZHZmlVcXExbTQ4ZTVNb0Uxbk1fWXRFWHVqUDZKWDJhSVp1UlFQUTdZczlITHVDWGNsd0JqQkc5UFVYc2Q0bjc3MkZhWDc0UklNOE1JT2lYb09xNjhZdFBiZ3F1bk5Id0FDemRsSXllTnpFMnRZcEFQMmNSTnZBSjFqb2tHVTJpYkt1eC01Z0sxNEVqdi1MaXcxRkNITGszY1g4N2ZGUmRYb3FEU29nNmMwOEM5eEYxdzFNUHNjMUd1dTdnX2FkYUVjMHl4clA4bktnelk3ekdaZnREUFFsWHJ3?oc=5",
-      "published_at": "Tue, 22 Dec 2026 05:44:32 GMT"
-    },
-    {
-      "headline": "Lauren Boebert Resigns from Congress Early After Midterm Loss - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNblNDV0syOFNGeTU1MzNuTkk0TVZoZy00WnNFbnpTRGs3dnFVRFRWZmFTdFk0QUFUVDhWaDl0Um14RUQyejNac2pCYzhLMDNmWnRyblh1MTloVGZaQmFyak9SVlFld3IwMnNTSXBzeG5MWks3Tm8ySE82UTA1UW1lZXgwMjJkcDRVUEE?oc=5",
-      "published_at": "Tue, 22 Dec 2026 04:02:06 GMT"
-    },
-    {
-      "headline": "US military holds drills near Guantanamo Bay in Cuba as tension rises - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3J5cTRUcml1QkV2NHN3UGprYkNRVXVNcG9Zd2t5cVd3Nmw0Y01EdlFJRk9RSEM1SEg0Znc5ZnlHcWlrTFp0VHlIVHcySUsxa3J3dkp0MGxodFd3Q2NMajhHUGFoMmEtOWhXbmhMaFZTdmZOUWpIVTZyZjVyYzBJeHJnd0JBOUoteVhVRW9GcmFFR0Q4cmlTSS1nMm5UcjU1RDA3NlEwTFZSQ21obi00cHZwem8?oc=5",
-      "published_at": "Tue, 22 Dec 2026 10:45:37 GMT"
-    },
-    {
-      "headline": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate - AP News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5",
-      "published_at": "Tue, 22 Dec 2026 01:05:00 GMT"
-    },
-    {
-      "headline": "Parenting influencer Ruby Franke, convicted of child abuse in Utah, not granted parole - PBS",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU1ItRm5pbVptT0MtcnRJcy1hb2l5UXptWDVKcjk2anJyTTRXYk1hRHZzbjAyeDY2X2lsR3IwSVFIU0k2azdtSzVSaGtGRG4tdXVwVlY4SFQ4M3FrZmN6VmFBUG5HampycW50UnVSLTAySGF2V3RvQnZzX0FMUjBQbEE3UWJqUWlmR2JLVHlNSVRwY3RDU3l3MjlMNmNvVmx3RWcwVVdWLUQzNW1CcnBqdUlYLVdobVZvZjFtcQ?oc=5",
-      "published_at": "Tue, 22 Dec 2026 00:43:51 GMT"
-    },
-    {
-      "headline": "Winter storm: Snow still on track, impacts pick up Wednesday - MPR News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVVmazY4blhuVW5fbXFrUExWR0twQmo5azN0b1dSa1doRlpHOXE0Y2YtWjZ2LTg1dU5weENHUy1sTy13Y1I4d2drTVl6RTZhVnVVaG9wbk5wYmVoTlVWTTZxbFNtR2JnZmNKczVqc3FtZjZkTXluTG92ZWFFYzJHX1UyYURNbVo0MUVzelUyZEIwbkljQWpSZE9n?oc=5",
-      "published_at": "Mon, 21 Dec 2026 23:11:00 GMT"
+      "headline": "Nearly 100 cars trapped on snowy highway as hail and whiteout conditions slam California mountains - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTE9zV0FXb1JIQW5BZFB6d2ZaWTJQOEdKX2ZER2xiV1pReHRfMWhJekdldUFORkx4endpTm54MGJJelZuRWRtTEZjc3BBb19mTlhtOTFuaXJIbXE5MjJDcE1lVEJVSUF6US1PQW5DUm92SzEySy1lZlFwdS1nQ3ZWQ2NseXB6dW9wYWlVTm5sQ3FlN014UUpRZWRXXzdfLW4xOEVhLURSRXZ1dnJHU1lLdkpSYUJHenpqWVVQcThOR2h5N1RBUjlBdTZkR1FUOTAwS2ZF?oc=5",
+      "published_at": "Tue, 22 Dec 2026 14:36:00 GMT"
     },
     {
       "headline": "Senate passes chip export control legislation, House vote set for Monday - Yahoo Finance",
@@ -72,64 +132,29 @@
       "published_at": "Mon, 21 Dec 2026 14:29:19 GMT"
     },
     {
+      "headline": "Man critically injured in Pleasanton I-580 freeway shooting, CHP says; traffic snarled for hours - ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVVFRjY0WUtWWXBKZkpoY0IxNm1pczlmdlhTU1M4enpQbmFBNDkyckFPXzVzcy04eE9taHk4UUc5cHlyWjZ0X1JXbXdCMHF0cV8xTU9MTE9yek5oa2JNUXRaQWVLRjZEcVFtazV3MmswT1NMS1F1b2xMaW4tQ3haTFJ6VmFxNGR6NHgya1JCRE9CTEIxVHN3TmdYYW83Z3FRSktRM2xuM2dqTkY4SnNwZdIBtgFBVV95cUxQbmVRcmxSYlQ5Zy0waUM5NkRWazZxS2M0T2ZMc0tlTm5RWjA2TUVxWV9oRk1QZnZiZTZ5dE5senpWd2NPdXVuTGM4aXM0cm9WUU9ZVVAzOFp3Qzh3MG9aczYyVVZsX214R185anh0YjRobTM0RktzMklwOFZEMHNQYTVDS2wtT1NpaENsbDduRmdIa29SekY2djFDQUFlSkhRaDBzeGtueldNb21UbVlwcG56SXk2Zw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 07:48:12 GMT"
+    },
+    {
       "headline": "The lawsuits are starting. When could we see more Epstein files? - NPR",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZeC0xTHN3SmxsRDJRNk5lYkd3eE1pZXdiMDdhaDFwWEs1Q1RlZmZUUC1CNzYyVEhtQl9WUG5LRzlJdGhvbXFyZGZJb1BGR1NEWW9uVkJpSURheklURDJ3ZTFJTENsVWZRQ1hYR09lNWpjMy1uR1Rn?oc=5",
       "published_at": "Mon, 21 Dec 2026 20:23:58 GMT"
     },
     {
-      "headline": "Guilty verdict in hate crime killing of Black people at a New York supermarket may lead to execution - Courthouse News",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSW1hRjBSV3AteldmU2M4WEpHZDlaWVRBMGl0UWpqZklrZGFyUk1XOWFPTUNyeU1qZlU0aXk0Z0E0ekFzMlFhSXgzLTQySU52SGVNZTVwa1IwTXVpNEtiOVF6UUFRN0p5cnZZdFZHcWk2eGMzSmtNbXkyUEVnLUFDQ05CR0V6c2JTb2RDV1RrR3JLdXJJY3RmRjNndFdGMVI4TXVHZEhvNkpRR3p6TExOX1lZUWhuMmRZMkhCZjd4R3N6VTEyTFFLTVdvTQ?oc=5",
-      "published_at": "Mon, 21 Dec 2026 23:23:30 GMT"
+      "headline": "Boat Captain Pleads Guilty to Misconduct After Deadly Capsizing - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3E2akRiNWNBYjVQZnlxcTVfWm5JUDRXNWdhV2c5a1hZamdmbzBIRjJzaG11ZUllR2s4NW9ydklNcDB6UFhLdHBZZ0VicTZ0bEFKc0JMc3pGcG8yN1pPcE8xYkhpdWpQVEJMZ2RESUZhUFVWSzc0c2pYSXJyX2h0TzZNQXRoeUVYLTRfYw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 15:42:57 GMT"
     },
     {
-      "headline": "Trump plan to deport Somali refugees draws ire from refugee groups and community advocates - AP News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSE5BTjR6dHBicy00YWNlRHFJV3BxSEdQaE0xNy1fU18xS3ZualJaS05MQUd5bFJHRjlsRGxQeEF6RDZQM1RjOXpzV3NiRW9YU0R4b0ZwUUUtdUxfR1J5VExlU0loTndSQ3RLV2x4MGgyampsSlpLcUxLUGZvLWdlN0pITUlUVmc0MURKdw?oc=5",
-      "published_at": "Tue, 22 Dec 2026 02:49:00 GMT"
+      "headline": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence - PBS",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeG9BNGdFTlVacl9Ubl9DbnMwek9IYVZYdkZRYWM4YjFtN3Zab0hsWUt2WDZYVmJlYmRYNXgta2Q4ZmNseURvZW12X1Z5d01DQlpqcVZPRHEwZ0RsREdlRVZtbDBYcGxTM0Q1dWdqb0Z3anNkQWdSdmxFSHA4Q24xTUFQcXlsRl8wMFpVMzhpR2o2R2taeTVsWUNUeXl5dzU4SkxvUVVCU3YydnB5dmJzaVdaMm85OURKTENRWDlOaDJIM3VvaW5rRmpWR2xYbzRTZ0lr?oc=5",
+      "published_at": "Mon, 21 Dec 2026 20:34:04 GMT"
     },
     {
-      "headline": "Judge recommends Luigi Mangione serve his sentence at a medium-security prison close to home - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ05xR2t5M01FVGtSaHdEejQxMDZZSnRJeFRfYnFiVFd2SWFqeVpFQXFaLVJWQzVBd2ZBREtPQld3V2FDZUpQQ1lUd1dsYU44LW4xS1YxNFhMMXphTmRUUHBRUDc0Qzc3b1pycFM4Tll2NzkyeU42VTNsbzNHblRZNzJjQkVkU3llREd4X2JXUkU1QVlCMURkVVhvbXPSAaIBQVVfeXFMTkVlTlRhWFhacHE3ZzRkUVdXXzl3NGROeGRvREZvblpaWWVLRzBMX1plSVR2eGM4RUR5b3BrVjFsT3FMNmZyLUM2VmVEX1M3QTRtc1pZdjNVY19GZ3hBWjhEWkNaM3d5cEJVb0RBWXNfRkw4Ukhqd19kWXI4NTBlZzZHQmJmU1BRLXUzNkR2V0wwbHJBdHJkUEY5SnBvT3JHdzdn?oc=5",
-      "published_at": "Tue, 22 Dec 2026 01:19:37 GMT"
-    },
-    {
-      "headline": "Trump boosts child investment accounts as parental sign-ups lag - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUHNLbTZPQ2QtRkYxUjJyVGt2X3k1ZkVzdEpDeDBVcE5lSEt4aXl1dVMzV3Npek5PMTM0YXlQcVptQ0xTZ2pNRTRBVVBhWGRwb0t1TkowU3hob3RQU1dsZ2ZzSmQtRjlGNXRoVG1yTFBpa2xMUzdEaDVtS0ZkWmpLN2VWVGdhWkg0WThfZDIwdEk2MVd5UFE5Tjh2dy1ZLUdVUHZrMDRvc3Q1TGRIc0VrYklPMnVqOEdPYmx1QnJYa1BKODQ?oc=5",
-      "published_at": "Mon, 21 Dec 2026 21:08:19 GMT"
-    },
-    {
-      "headline": "West Hollywood woman attacked during dog walk reunited with good Samaritan who rescued her - FOX 11 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ293Y3UtLTgwLWU0VFRxc0hFZUFTZ2N2LUlMSFdCZ01USFA4T2EtaWZxcDI4TUhsNTJZNV9CVWpKcGJ2dmNfVUJBZHVXZWZyUjJMUjIzck9LNWdHd0lUUDlFMHVNd3lmUm82c1AyTFQtSDZXX1ZTVi11NFcyVW5TdTRFWUp3a3AzbDJSbXBEYXRTRExiQkdVSURQRkFSUE5hRUtJLTlRYkN2RXlJV3Y1bTdn0gG3AUFVX3lxTE9BbC1aUTk0OEt2Y2lGMmRaOHZ0WERxUzJvZXh2ZEU5MVBrX2txbXlRbXh3XzhFUlhTN3NPbG1DRmpxWHRJVUVEYTNNZThwTWFhcDN0RUpfS3d4Sm92T2o5aktnTWxSUENPMUhiTE9jQjc3QnNQZGZFWmo0emF0RlNFb1pFTHhkenFxMDFvQ3RQeW1jeVp0Z2QtTkhFaFhvS3JVNE9OQlRjckZYcDg1MDczd2s0Vm1ycw?oc=5",
-      "published_at": "Mon, 21 Dec 2026 06:14:06 GMT"
-    },
-    {
-      "headline": "S.F. waterfront landmark to close ahead of king tides - San Francisco Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb01TbTdsUF84LW1pd2VxVXVGOXV1b1VkNmg4cHlnLXJFN2tFUmhiSXF3aHRLQmg4WkZiV29FeG1ENFJDeWJOLXRNRG9vMVEwWGdTVjRqNG8tRzV2RUVZa3VERlB5bzZxdjJ2WFN5V09wZVA0dXV6RWE4N1FOZWt4N0YzYndJY0FkVEV4UWxB?oc=5",
-      "published_at": "Tue, 22 Dec 2026 04:18:05 GMT"
-    },
-    {
-      "headline": "Trump reorganizes Park Service and Fish and Wildlife, moves coal mine regulator HQ out of DC - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUDRrX0UxSXR5eVBoTVNpSGpUOTVMYWszZHBJM21UdERGQ09HTHhjY1pFeU1qYk5QZDhNcE5oTmdsdXV5Y3pQZEtLSTBCcnRuQjduUmQ1b0FYSUk1Z0hoNTYzNkJfd0s5XzhSRlZQQkVUb2xrZjF4dUYxUHk1Zi1FQThJMWRjaXNuckxrYnBUcTZNMS1XS0F3NkEzYzhPUFVYYmhBZlhRbTN5SUZZNU9Jb29Rc9IBuAFBVV95cUxOTU44YzlsUEJWUmdwbm01TkwyUm8tdjRieHBNSjJWT0EtQkhmXzNHcW5GanQ3RU5KRWJjdy1SNXpaVTZGekgtSFdONHRoYnhfNTJhMkFLUEptdFducEl6enhzSEZLZGVkSGNiREZJMDBfRjV2SnZTSmk2UkRlMGZfMzBIeGZGaWdaN0dRYjBndGtBVmNBdV9ReVlENlRiZWE3aXMzN1hmdENiNF9TOWx1TThRZ3N5anVF?oc=5",
-      "published_at": "Mon, 21 Dec 2026 22:45:00 GMT"
-    },
-    {
-      "headline": "Driver shot on Interstate 580 in Pleasanton; eastbound lanes reopened - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPclhfTnJaNDdJTFVuWURBQ05jRkV0NXhaZUt4Vk56N2tCbVFaYnUyN2wtTlViLVdCWkJ2WXZNazVpT0d1R0ZSSTE0bWJuVFJ0aDVNa2RlNW83WTdLWG5fVW1sZDVXTTZhT1h1T3lIQVRGRDMtOXg5UUt6OEVhVWpIamhKb293LVlUcjVGQWljM3ZCSncxX2Qw?oc=5",
-      "published_at": "Tue, 22 Dec 2026 00:02:00 GMT"
-    },
-    {
-      "headline": "Senate fails to pass defense bill, breaking 65-year streak as lawmakers head home for holidays: \u2018Running out of bullets\u2019 - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMXVlWThRQU84THNoQmxyNDN1c0lrOEZicEZlbVlZN0dGS0ZQLVp3QkFRZERMTnJvZFRfaF9mS3BjOFhjRzB3QVpSWGZVb1dYYUhsaWZjRGVhUzYzLUQycE9URGVxblZjS19ReVM5Rl9UQ09hZTY1MTRES1VLV2h5UW5lQXJFRGpGaTdNZGI1eUl4UXZaWFdBWl9mQ2FGQnM1Nll6UDdRaTVyRVdUTUFOcks1c3ZsUGpud21Z?oc=5",
-      "published_at": "Sun, 20 Dec 2026 20:37:35 GMT"
-    },
-    {
-      "headline": "Trump\u2019s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2dMZ18tdS1mLUZOaXJPV1Q2WVl1N2xyVURkRndDdUJaSzZGTF82dTViM3BUYU5tTGVFTlJMZ3RjZDVFazRTU29UaUxsZ3MxQVJRdGZSdnBJeHN5ZG9rXzBrNmpfX1N4OV9zRlQtQ2h1VmxaX2RrZTFuMVRLdE1jNHdEcnlodmtRcnc?oc=5",
-      "published_at": "Mon, 21 Dec 2026 22:52:27 GMT"
-    },
-    {
-      "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPamJVSnFUZ0dnX2REZlFSVURwYkdYUzJ6SXo3c0VxNGtVV013R1gtZl9WclNoNXZwZ1RKYjF0X1dhakluQzVNZEtZdmJTQzc0U0xVeDJLYXctWURXUFJuU2tyekRHeUVKUkZtOVF1ZWI3WU80VGI4NUVfR0FLU1VwTlNMX1pJZ2Rw0gGOAUFVX3lxTE1ZbXd3cUcya3NWaGlZZ3RLalFaY3hTZkkzYklzUzRsbDlySTNjclBRYm1aWFVmdnhNcXhSdVRFVHhsQnV2dWdkcGVBV3hibHFkamhDZVVxOUt4bm4xVjFqWGNPUTFPbEZ0LW9pc2V3V3RjUUVDNFhXWWd3Z3U2ejhEaTVBWjJZTnNEZC1zaGc?oc=5",
-      "published_at": "Mon, 21 Dec 2026 21:13:10 GMT"
+      "headline": "December 22 Warm Storm Flood Watch May End With Snow On Christmas Morning - Just In Weather",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVNZXzM1S2cwU21TanFnemdHWWFib0FXNEFaQ1IwV0hXdXREbzFaa3YwUUtYZlhzWjJEV1FJWXRocW1jV185VndpY2lLN1pXRmtFXzZ6T0thMWJ3QnlaQlpTWGZXWnY5dVJQWkJ4TWh3MldOYnZmNTcydlV2dHpzb0h2NzZ4bDlFNkVyNmc3OXd0WjB4clRFRnFQTUtFNkxiTmM0bjc3eVZRNnVTVHZYOA?oc=5",
+      "published_at": "Tue, 22 Dec 2026 11:22:28 GMT"
     },
     {
       "headline": "Alders Propose Rival Budget As \u2018Last Resort\u2019 In Another Rebuke Of Mayor - Block Club Chicago",
@@ -137,54 +162,14 @@
       "published_at": "Mon, 21 Dec 2026 19:55:55 GMT"
     },
     {
-      "headline": "Texas faces severe storms, snow and a Christmas freeze. Here's where. - Chron",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNEQ1c3h0a096d256NXVicFI0UkdfRXR2U2ZLMlUyZkxyczQ5UXhEemJCcGRPTlloZmJmTUJvMFFoZURUTFJSV1FmOTZxTlo5Zi1uc2s2MmVETkhvRE94bVE0VTlYa2RLNGlaMWJTNElJNXZhTHY3SDNnNkltSTlqWnJqazRMZzk3NFBaZg?oc=5",
-      "published_at": "Mon, 21 Dec 2026 17:46:14 GMT"
+      "headline": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate - AP News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5",
+      "published_at": "Tue, 22 Dec 2026 01:05:00 GMT"
     },
     {
-      "headline": "N.Y. doctor fired after patients were allegedly prescribed drugs without consent - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMnBHNUJUdlFZMkxJRllySU12eHZiTVZVU1FNYXVrZmZaREV5T3dRdVZlZGZYdWhmOHZDd0hNNjBZMUpWZlVRVHlaME84ek9kZExhUGpsZVczR0NBVTNYb3dkekZTelFKWVFoRGY5aTNEcXRnTE9QZ3RqZ25CbjVwc29iRkNhR3ROb0tyWVY5cnhOMDdyRkZ6RTdQM1BjYWt3ZlIzaVBocndaQzdHVTZzZVk2Nm91TEVBNmhDcUpJOWF5VDhhdnNkRw?oc=5",
-      "published_at": "Tue, 22 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "headline": "Gov. DeSantis suspends Monique Worrell as Orange-Osceola state attorney for 2nd time - WESH",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTjlROHRLa0VGTk0xc1EyeG9mQk5NVmJhbHc4dlF0ZXFVQlAxemlaaVRrSmtrNmJlSTRIVndtZ3luTU5sZkp5SzRDMHNHckluYlhkcWhIRzJDNVNnWi1LQTMxb0w5bTRxUUdoYVlDVnlwbzVsbjVrS0swbGJQV3BoVnUyR2thRHhEdzNrUWV0WDFGeWxIRHRjUA?oc=5",
-      "published_at": "Tue, 22 Dec 2026 04:21:00 GMT"
-    },
-    {
-      "headline": "Numerous crashes, slide-offs reported as light snow falls across Maine during morning commute - WMTW",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV2M2ZmRfNER6dmxOQjd5UFk0dUFrMm52RFZsS2N3WVRHS3RJT0RYdGpYaFUyci1mSGFqRVNHZ3pkenlhaVJRcXpua1hHaGhGMFZWVDdoUmNLd2FWaXRLWmd2SGtWXzhPRld2b1l3TDJwNm4zbVY2Z2dkYm4tWFpHNlhsN0pnUHVFdEtCNUVEMXVacjJ0TDJRYktjZUd0Mzkt?oc=5",
-      "published_at": "Mon, 21 Dec 2026 14:47:00 GMT"
-    },
-    {
-      "headline": "Farm bill \u2018good thing,\u2019 but financial struggles still a worry: Farmer - NewsNation",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb2c3MVZsakpKMkpvckhnLUxXWjY1b1FnRy12dkF0b1pFbmZzaW1UMzM5MU5VV0J1bEtCS1JZT3hndG1IcThfQ3FOenQyamlxWWE2WHo4TnVPOGpZX1FTVjZIdENHNXFjcHlfbjFvbl9CbTE4SFptSVZqWkpCR2lxZEV0ZUxWWDBmdnlfWktQeTZBTUXSAZgBQVVfeXFMTW53OS0xTWhROENTOG9MVzY1U3Y2b0VtWGppZDY3Y2ZFSXJacXlHQnJLMFRhTXBtN3VJVVN2LVFZeHlLM2pFeWk5ajQtSlQzaWJvQUtKUjNkYmJMQl9XZzA0UjZhaXRwQXBJS1VILVJNT3ZBZklIU1Y0VTFnWWtzZEViRUNDNmd6WGhzR2VfcUxvQkNiRFFKMlE?oc=5",
-      "published_at": "Mon, 21 Dec 2026 04:19:39 GMT"
-    },
-    {
-      "headline": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY?oc=5",
-      "published_at": "Tue, 22 Dec 2026 10:30:00 GMT"
-    },
-    {
-      "headline": "Driver suspected of DUI kills CHP officer on Highway 4 in Pittsburg - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPajJrT2w0VG1CSWs1WnF2OERWUGxLNzR5cW5XLUR4NHFGbERneGJEdHQ1Z0tZbnlSSDg4cEdSRWJha0JNXzd1ek5YaTBrdlFodHkwbXN0RDJ1cVBoTEZ3VVFoOUh3STN1OVI5Y2lHNzE3ZTFGNzNaU0VvNVJFTzh1eW5jcGNxUVEzRlZpeU9kMFVGSG5zbnZfVEswMA?oc=5",
-      "published_at": "Sun, 20 Dec 2026 18:53:00 GMT"
-    },
-    {
-      "headline": "Congress approves warrantless surveillance \u2014 but swears change is coming - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BZWZIZzMwNnVFN0tvODN4cVNMWjRBZy1JYWlMMXcxa29Jcktlc0t0a3lfT1pvVTQ4VWpfay1PY2tlQ1BWMzhWVDFhWFJBNXVEZGZ0VkhXbF9JMTFoZUpsQWxCMnlyTG9GS05sLWJpTW9BMFVQbHVFUVNLUQ?oc=5",
-      "published_at": "Mon, 21 Dec 2026 22:37:01 GMT"
-    },
-    {
-      "headline": "Travel windows to and from Tahoe are narrow as big storms loom - SFGATE",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRkdSczFBMmZmNHgtTVBKWV9OX2pjR1E2VUpNWXVKTEJTUGFzTndfRU1aRkpJMVZRTm41eTZGY1VMb2ZXSmM0V2Q4eHVpeGZvdGU0RWFsTW9vRzFsaWxrYklGN0FRUUFIdnpxbkxmVkRqZ09aYkNGRFByZ3NwbTBrU3htbFBlejhC?oc=5",
-      "published_at": "Mon, 21 Dec 2026 20:09:27 GMT"
-    },
-    {
-      "headline": "Winter storm warning issued for Southern California mountain areas - KTLA",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQklwd0NkTDl0S0JCUFAySkp3c3lKT3o0dHhmVHNnU3dMV2FPTGNtZENfdmZqQjlLOXNKWEVyZmJzN1E0ek1NR0JyVkJkMHFTemhzb0dXYy01QldiWDd5VmlfMDRTQnpSYVRVSFJLOXZwMUc3TzRINHZGVUo3UXlDb0dKa3diUngySVZFUllDc0ZrVXJ1dU4yN3B2QdIBoAFBVV95cUxNb0dqTWFMZXFMMXNQSDJELXdzQ19rcnd5WDNkZjRtcXV0TGUyUmd1Z1l4YjR1UUdWMmlROXk4cW1aSEZKeVYzWS02dl9ZTjUxMHh0WjZqbXByeGVCcGtRbDhsV1hCems3MGI5dzdNcmpLaW5iM3JCRHFFUnVpRll1RXVSd3lCVEVlRlN1eFcyaE5keXN1T1E4ZktYQ29Cb0FE?oc=5",
-      "published_at": "Sun, 20 Dec 2026 22:57:25 GMT"
+      "headline": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, not granted parole - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSlhPaVVBUzJNQnV1bmZHeWJwN253R0FneGZCNzNHb0dsZWtqdzNvd1A1dGJHbWxwdlhhS1pJNGdOWTY0S21jOXBWNnhidGxVeUtYakVPeF9xQjNRY1dBVW5SR1c1ZHN5UHJLTnFUZmoyYWdKRllLR2Nuby1sM3JYbFNuV3Z4ekFSdG95WXhvdy1tRlN5cnhKVXdrR3lsN0szMFd3eGZkcTNrVUZQSUE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 00:19:00 GMT"
     },
     {
       "headline": "Andrew Hayes case: Memphis Judge Javier Bailey delivers emotional speech to wrongfully convicted man for murder of Danny Harris - ABC7 Los Angeles",
@@ -192,94 +177,44 @@
       "published_at": "Mon, 21 Dec 2026 18:31:37 GMT"
     },
     {
-      "headline": "\u2018Looksmaxxing\u2019 streamer Clavicular pleads not guilty to rape of 17-year-old - PBS",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYWIwSldSSFRNMjJUY0ZTb3dmdlRkV3RsSHVnVHNqSnl1am5pMW9rUjdpTzJjUExxdS11Ynh2RVphU0dMeVllSm5xVlRKMXl0OVZ3OUg5RFZ4R2tUUHE1UHVFekxRRGpISzJ3bzlMTXNZMkVhSGRxU0ZaYUJUUnc3aEpEeWZLS1hzX21XNlFhd1Bhems5WWdneDM5bkFwcTI2RTZRdWM1eXhGRThlX0E?oc=5",
-      "published_at": "Tue, 22 Dec 2026 00:30:52 GMT"
+      "headline": "Trump reorganizes Park Service and Fish and Wildlife, moves coal mine regulator HQ out of DC - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUDRrX0UxSXR5eVBoTVNpSGpUOTVMYWszZHBJM21UdERGQ09HTHhjY1pFeU1qYk5QZDhNcE5oTmdsdXV5Y3pQZEtLSTBCcnRuQjduUmQ1b0FYSUk1Z0hoNTYzNkJfd0s5XzhSRlZQQkVUb2xrZjF4dUYxUHk1Zi1FQThJMWRjaXNuckxrYnBUcTZNMS1XS0F3NkEzYzhPUFVYYmhBZlhRbTN5SUZZNU9Jb29Rc9IBuAFBVV95cUxOTU44YzlsUEJWUmdwbm01TkwyUm8tdjRieHBNSjJWT0EtQkhmXzNHcW5GanQ3RU5KRWJjdy1SNXpaVTZGekgtSFdONHRoYnhfNTJhMkFLUEptdFducEl6enhzSEZLZGVkSGNiREZJMDBfRjV2SnZTSmk2UkRlMGZfMzBIeGZGaWdaN0dRYjBndGtBVmNBdV9ReVlENlRiZWE3aXMzN1hmdENiNF9TOWx1TThRZ3N5anVF?oc=5",
+      "published_at": "Mon, 21 Dec 2026 22:45:00 GMT"
     },
     {
-      "headline": "Senate Confirms Dr. Nicole Saphier as Trump\u2019s Surgeon General - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzc5Y1JnS1U2eUJHelB5SF9ZU3hxNVByTTBleDUwb0NfeVhZZjhjdWtnQmZ5ZW1CTHZLSkM4S3Ffd3BIdFVzNnk5bmVrZElvNU1fWHBKTlN5ak15VXFfTVlCUHdOT0ItYlJFMS04WUpWcktaRVJvaTM2OVpreUthWVlfUQ?oc=5",
-      "published_at": "Mon, 21 Dec 2026 19:04:44 GMT"
+      "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPamJVSnFUZ0dnX2REZlFSVURwYkdYUzJ6SXo3c0VxNGtVV013R1gtZl9WclNoNXZwZ1RKYjF0X1dhakluQzVNZEtZdmJTQzc0U0xVeDJLYXctWURXUFJuU2tyekRHeUVKUkZtOVF1ZWI3WU80VGI4NUVfR0FLU1VwTlNMX1pJZ2Rw0gGOAUFVX3lxTE1ZbXd3cUcya3NWaGlZZ3RLalFaY3hTZkkzYklzUzRsbDlySTNjclBRYm1aWFVmdnhNcXhSdVRFVHhsQnV2dWdkcGVBV3hibHFkamhDZVVxOUt4bm4xVjFqWGNPUTFPbEZ0LW9pc2V3V3RjUUVDNFhXWWd3Z3U2ejhEaTVBWjJZTnNEZC1zaGc?oc=5",
+      "published_at": "Mon, 21 Dec 2026 21:13:10 GMT"
     },
     {
-      "headline": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VOMDJRcEhxUWc1YXBLWjlBUWRTZ1l4YWpVYnVXX2gwWXRUWWVrdnNvWURfQzFXZl9pZkJ1QkFTelozQ1l6RllpX1RKTjNhalFsb191Y0ZpdWdHNmlXQzZVRXd4c3dndWtEWmk3STN0bm5oR3luMElyRUNWZkdackhSZGVxMlNZYTgxak0wOVQyTWM5WmNkdnJTbWZLbWxNLVhZTTBOVmRfeHRRN3BSM3QtRkFabW9oVTFn?oc=5",
-      "published_at": "Tue, 22 Dec 2026 00:23:00 GMT"
+      "headline": "Americans in 5 States Told to Prepare for Days Without Power, Food or Water - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMGJMbFVPQ182Y2RPQWpxT0thMmNqQXo2blJ0MDNUdllPbTdmblUyZVJKSlE3QUtoV3lSSXVzeWp5X056ZWYyaTNKUnhqTFB1eUhxWDVETEhWdHFNTmVKM216N3lNcXdVVTZfX1cwT2huY0E0aFBHdFl3ZzNVUHNBWEozdW1MMDNBMndNSDVEemRIV0tzRGVOYzByd1BlQjBDZXc?oc=5",
+      "published_at": "Mon, 21 Dec 2026 20:10:00 GMT"
     },
     {
-      "headline": "Alex Pretti\u2019s Killer Was No \u201cRotten Apple,\u201d Indictment Shows - Slate",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORFUzNzNSVVRNZzkyVDBkZ3FXX3hCT2IxQVFiUi1KLUJEVW9KdS1qVG1lUm5yRS1kOWd3V3luWlk1VkpkNmkwUVhpSHptdmEwbFczWmxzQjRmem8tcERoU0UxSVExNWxjUWstOUpKNHFIRGpud3ZZbVUxUHRqOGRnNlFLUmNXaWU1MUticHhTN1FqQVZ5Zlc0RmtLZWpMZFdKOF9aaXNzcw?oc=5",
-      "published_at": "Mon, 21 Dec 2026 16:00:00 GMT"
+      "headline": "Another storm takes aim at Seattle for Christmas Eve with rain, breezy winds and mountain snow - Emerald City Weather Blog",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUjZuaDVHT0otNDdoaFhnbXFfZ3NZQUN0TjM2Uk5VQ1VFLU5OdWlGUXp6QzQtM3k2bC1YMDRsMUhJSC13a011UHRXR3dEdXl0UmpqUnpZelpTVEd1NDc0aFNBb3J4d3ptUkNoU3N2VzFoRmR2VEd1QWpKa0s0ZG53VnM2MmN2dmRBaXItWVRiN3Fsd0ZnNTltQklPcFlWdGhoaU5pVHhqY1h5Z3lrQXJyQS1ZLVJBT1RiZEVoNk05NnZEZWc?oc=5",
+      "published_at": "Mon, 21 Dec 2026 23:03:32 GMT"
     },
     {
-      "headline": "4 Men Charged After Florida Camper Is Fatally Shot in Tent From 160 Yards Away - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbG8yOFhHMDhWWl9BVVRFTDFKT0h5YmZmcUF0SWNCb0tHaXRfb21XcklJQnJET192ZVVzczg5YU1oV3lLTXRxTEVHVTE3cWlPN1hoS1NKbzB1MDlxb2d3blhFQnNwdWJVZjMxU0pOY0J3dmJxdHNsTjVVakVVSk1oY2xR?oc=5",
-      "published_at": "Mon, 21 Dec 2026 18:41:40 GMT"
+      "headline": "2 violent daytime attacks within hours in West Hollywood spur outcry, call for more patrols - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjZOZUl5d2EycS04S09kZFJRN2lxcXk2MFF1OHJlWXNMd1hxWGZVTFVxVERHQk1fZzdJZXBsLW4zWUJZVC1RTVpTWE1yYWlSRDU4bE1Gb2pDSk1Scy1hNjVtNkp3bExIZFU0WUg2NnpqWUtnNm9laDVnNFpkT0pkM2tvbFZFOUxTOHh3MmZKMGFVY1lVaFR1Ym1SMUNXMTZOXzlieUF2ZU4zSThVaWhUaUhPNDhXa1hCdTR3Rg?oc=5",
+      "published_at": "Tue, 22 Dec 2026 11:00:00 GMT"
     },
     {
-      "headline": "Resident calls police after seeing burglars on camera at L.A. home, but they got away - KTLA",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaW04Ykl4T3NlTWJfM1hHSGZBMzl0VW1iaVowUnJXQU8xLVB3NV9rSk81MzBNbnB4aUFNZGhJb19mdzRoV3FjdEpCNXV2TW0zRkZ2SWJBVFlPcEk0T194RWRVb3pFaDhKSUZuRzEwR2wwZmppSmpiR3RPeG1IYWxudWxaZzlSYVJRNVhrQjFEWF9DMFdVUUhSVXlYOGVKekJWUFFoN2FPMU1JSWFwS242RHZUVHg4cms20gG-AUFVX3lxTE9fRjJRa2s4Y0JsTWhLNTdjQ0RDRHhfRXM3Mmp4Y0RQOElVcTFVNV9jMTBLTWI0d3lLWmJSUjFfYkE4MlliMEptRHdFYXZCdW5YWjQ3TWJCUHBlajAtczI4ak5pc3h5Y0dtLXRnREluOUkzM2hGLWljQzhVb29lVFkxZDZfa0RiZXA2aG9waGdiSk4wY3FCSUU0ZzhQOGRGeUhxbXZpZ0pzX3hfZVhHeERpZXc1MktFNjBGSkJnNEE?oc=5",
-      "published_at": "Mon, 21 Dec 2026 15:30:31 GMT"
+      "headline": "Informal meetings about how to \u2018DOGE\u2019 Nebraska DHHS have been happening for about a year - Nebraska Examiner",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQmY0WjNaRldzTnN1a0tFSXhZQUVxTnFCblJUWDZXTUp6NXdGNnJzLVNpcDFOOVcxZDlobzJxUk5fdkNtZE4wZEZ3SXRacXA3ZU9ZRDlybUM3OHozQ2Nqam85b3gzZHRpVFQ3UjJWWk82TWdBVkIxTFowOU5tWGhLX2dRY1ZPWU9vYnVnVVBiZ0VCTklkZ1Z4b21kQnh4NEluZ0pEanI4LVR5UHlqTEwyRVBlcnZmekQ0ZFZQSVZJQkhCYk5Remc?oc=5",
+      "published_at": "Mon, 21 Dec 2026 11:35:52 GMT"
     },
     {
-      "headline": "One killed, three others wounded in shooting at central Vancouver apartment complex - The Columbian",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjZLVlBZbjhjWndWZzBNUXQ2Ty1VYVJwZlNNTWVqMm9PaWZrV0RMU2w1bk5LckVZQ1hMdXNDaFAxenZDRm9oNDRkRWFmaElMRmQza0I4ZnFRal9IVjQtU2Y5b0VES1VnUk1yeDk5Z091YWNZQzQ2RnEyVW5sUk13RmFiZEFzVmZ4eU8yRHM3cFpLQnlnaXd2amZBTzd2TnFDTnV1QkxmR2JlVFlaRmdFNGxTSVV0dTBMdHVTQUNIbFd4aVJVTzVrdTJjcTFDUjIwNjNRc0FTN3F1RkE?oc=5",
-      "published_at": "Mon, 21 Dec 2026 22:56:09 GMT"
+      "headline": "Ohio legislative seat flips to a Democrat after recounts of overlooked ballots - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXlpc2psTm5kZTU4RXBFZk1qMkxWY0F0MzFKU1YwdlZqVmljTjdHbWRyNlFxVDRHOFpJWTdIX2FlQjA3ZG5oTXBwUWhOeTNhTjVPbnFDOWg2SDZNbVEtenBSY3MtVTV4bk91cDQwaFJCNGdydFFoRlQ5U3d2TkhGbl85RlJBUmZYZWdfRGZfT3IxWWxHWjlEV3o3eEFqazVnSjBRcEROVQ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 16:57:00 GMT"
     },
     {
-      "headline": "Christmas week storm brings South threat of strong tornadoes - The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc0F3UUEtSHhqU2syaUVMX3hTT2lrT0NFcDZNTlpsNmhfYlV1aVVLcEJCb1hsUU9HMlVHVHFNM29oNG9SaHM5OXpOY0tPLUdOcUlJUW1RTVUxa003RnZ3aS03MTVSLXBnYTNGdXk1UVNxdkV0Z0ZJMjIwMS1kZXBCMGlPT0hpTXV2amc?oc=5",
-      "published_at": "Mon, 21 Dec 2026 15:19:00 GMT"
-    },
-    {
-      "headline": "Colorado faces damaging winds, snow and Arctic cold just ahead of Christmas - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGpadXowXy0tMkJxbVBQU0w3dkZoY0Fsa2xDTFYxTW5zdkN3V1lkTUowM25YUV9GVU5ia3ZBMVV5UUY4em1TUG5Gek94eXd0NmZIN3pYNVFrSU11N3I5UFFlZGNUM0lHaXA3TVdwWTQ5MGVyTVNZNmhfLTBXNDREQXpTeVRaQXB6RGg3X0xWNFhvQ1k?oc=5",
-      "published_at": "Mon, 21 Dec 2026 02:03:21 GMT"
-    },
-    {
-      "headline": "Numerous crashes, 1 fatal, during snowy morning commute, police say - WMUR",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWkkxa05lT3ZWSEtVckJZTG9WLUFaOEpfTXBFR2VPV1dYRmxnOGl3WXVHdVZqbERHbHctR0FYM2NUREplajkxUDAtZk1lQTFGbDZORE5mR3JxYmRjMU5mRkRMbXgxblk2aUhKTHRqZzhPcUwwa3dOT2czZzZsaGNWdGV6TzJ4OE1ZWW41XzNha0ZDWDk0?oc=5",
-      "published_at": "Tue, 22 Dec 2026 01:56:00 GMT"
-    },
-    {
-      "headline": "10-year-old boy bursts into tears after learning foster parents will adopt him - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkxRbFZIZndsLS1yVFpGYTM0YXQ0cXRnNVBmRVgtbTcyQ0FFM0ItNEI2QjFxbF9QOFdRWk1iTGpJTUZDUDUwNGpIN1JrUXBmYXVUYkFNZjF2M2ZMdE1oSi1yZXI4d0dnVGFhRGp3czExR0dDRUNlWGdEcXpoUTVjeDhVQl8xdThEa1c3cFMwTlFwVlFMRzRKTTVfMGPSAaIBQVVfeXFMTlQtRWJtVUdjeFV0Rm40aGpybnlBR01YdXpuOXcyN3l3QlctSS1Ga3gtSGZjQm5vVXBSb0N5VTdxVXFVbXRWMFJMTTRGUWdBQjZITlRHWkYwSVF2WmpfOHhMR3hnNk5oZEdvUVVSbzEzS1N2SWIzU3l6aFlhZXlHbFVLcDNsVWwwaHBacnlRckZOR2Y5TGd3eEZTQk1RTFg2Vlpn?oc=5",
-      "published_at": "Mon, 21 Dec 2026 19:03:36 GMT"
-    },
-    {
-      "headline": "Trump sued over 'Lake America' name change by upstate NY governments - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVBWOTJvVUVkMUZnWWpmYzVXdDhQOFNIR2tWY1ZjeVM4OEVCU0Z5RUtqbzg4N3VuWmdXQ1owUFRmQVpnWS1ObGdxV1pxYmNqQ1A1TVpOLVRwU2ZvTHRWQlYtbnVRVmFyOWh6aV9aeXhES3ZpVHRURE9GbW5GYXYxTVdmWHdhUjFUS2YyUDRoVkhxbkZSdldhRFdTNXNLV3N6WGhETEhn?oc=5",
-      "published_at": "Mon, 21 Dec 2026 23:17:00 GMT"
-    },
-    {
-      "headline": "\u2018Monumental\u2019: Energy regulator sees major power shift from permitting law - Politico",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjU4cEU1VjNEdEJNd3drM18tN1hwWEZLMFYzVC1iVTZGbVZ5T2hwbGhvZEl6aC14WU5IeENadEtGM29VYzJVMVF4cGlsZ1dyU19rSVJ2MzlYUjVsVTJiMTgwYlRVRlVmRUV5MWMyVHhIcmxfRVpBYUF5V0lycWhLdldPNy1PYVBJQ3gtSXlvSGthaTA?oc=5",
-      "published_at": "Mon, 21 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "headline": "Liberty German\u2019s family releases statement following overturning of Richard Allen\u2019s murder conviction - WNDU",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOFg1RlBBZnNqYzZ5VkozckY3cTNIYjVMR1lJRzdOLXRPcFR5aUp0di1XSy1fWDdKMEowTFlqdWNjcEFqakZGRlVLa0Nyc1JCNjNIU1pneXJUT0l1QzR1eXo5QzVkUHFjOENMT20tbHhwcXZBZVNzSWRLYUNDN191ZXlsMTJKY05Xb1dqYUgzUUVhSnVzdGtLSkpiZ1hWT09OeUY1TXI0UlhoQ3l1QTBWQ3Z5b09zZGduUDdHX1dmZ1ZzRzZjRDEtNdIB3AFBVV95cUxNMTFfSzkyb25nbE9JMzFHTXhrSjl4OWlqb1JiNGIzT1RURjZTUUhvTUlMc0M4eTRzVTF2ZGhzRWRod0N3Q2k4WmNiVHJxSXFSNFVuVWJwYmtGU0g1WnBzZ1dZbG8xQWg4cjVxY0VsSUpXb2pMR244dFpuMk1SemU3Mm81WnoydXQydzZQX3h1SzQ1b1oyZkNYV0pTanZyS3pabEpsdzFNa0ZBN0xsd0x4WVk3VkRwVHRnc1l2VHRxMTFFMHBEX1d2S3RYQXc4SlVFd3hqV05CVkNlUlJv?oc=5",
-      "published_at": "Mon, 21 Dec 2026 16:32:00 GMT"
-    },
-    {
-      "headline": "Trump is wrong on foreign election interference report, Warner says - MS NOW",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qM3F2WnhLVDJ2OW9EUDFVUWJvci1zVzR1Ry12OHpjYkVQOUlDLUk0UE5ETkoyUTFwRU9CWDlNS2NYOUpLcXhDcFZJMDM4RjVoSndvMXdUY0t6QTRnTEJuYmdRUFZpU1NEOWNZclZqMDBpeXItYkViaGQydw?oc=5",
-      "published_at": "Tue, 22 Dec 2026 00:31:00 GMT"
-    },
-    {
-      "headline": "Winter storm warning issued as Iowa faces heavy snowfall by Christmas - The Des Moines Register",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWU8xVlZncTR5NVpiOUg1NFFkdEFONkZabWxORDVRSzducUNfVTdvc1VJS1FBaVUtQ2hpRDc4ZEdhb05DcHZWZlRDUllhLVJKS2lCUnVVcFNoY2VGQ2dpU1JQeU91WEVFdW56Tzk2NEdZWmtRT0xNVEFJSldJMDBrSjFiRXFHb203RXdEcEJDVjJlVFFWWFFaVHFVcW9paV9XWV9PRmpyUVJHU2x1Wm83MUFCNVJsZ1dmbnJtb2I2VDBIYVc5ZV9JSmZCemxVbTg?oc=5",
-      "published_at": "Mon, 21 Dec 2026 21:40:00 GMT"
-    },
-    {
-      "headline": "Storm pounds Portland area and Oregon, knocking out power across state - OregonLive.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcEU3VzVlYlVsdFpSd0R2SjdpamZOeXhWU2xBZlB0dlJELWZyOXVsT0Zvem1nZXI1YUdCTHREYm1RcEJXSjJ3Z0FaMWt0bG1PZl9GMUpHQW9XQlBzVnZLd19BclVKQlFrWVdrMFFjWGtEZjhHRERQdlpBUnAwQTFHTGd3NzcyeGVQTE5XQ1BYTWZPcDVjYXNWaFVtX0REVURmS2tzdzllRXRFSENfSEZTa0U2NVpoSm5s?oc=5",
-      "published_at": "Mon, 21 Dec 2026 15:32:00 GMT"
-    },
-    {
-      "headline": "Thunderstorms, winds to 60 mph: Severe weather possible Wednesday in part of Michigan - MLive.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUN6bWFYelM5SVV0V2RXQVVUdjFoMmV4NGxmaFd0R1VQZ2sxckJ2LVVxemxySW0zZHdURDJjRy1TUmRYWEFmbkZDVC1ROXdPZDNZVG4zUFJ1TEV5S2JEcjI1NDZpbzVzSkVsVkZub0VrU3J0YXF5RHFCdnRfM1pZVzBaYTVwQXhyZWdlLWdDOTlHc2t2NWoyZXRGVG5ucms5NUliYTBhWFZoaExvM0pKTDB6bmg4UHc4WWdGcktYSE1vcWx00gHYAUFVX3lxTE5EVEc0VDFyVmNpcnVzalFlREFKWE5ZcERHSE1qRFNYNTVnYmNwU1lWem9udkdWTVdWTHRNOE9Yd3plR1VtU09QeE9SLWhDU19CMVNFc3BNbThzRFljTmNZZFdQNHlYeWNxdmU2Q3o0bkNFbnlycHRDd0V0bGVXYlhScEx5VWRyRHp3RE1rV1RmcVdRZ2NQMVNhR2I3NXctREc2NnlzZ2F6T2dOaG1JWFNTRG1lNk9MTFZXcmJGaDAya2lCbzZRTHlQajVrQ1paWDc5OHk2RGdvMg?oc=5",
-      "published_at": "Mon, 21 Dec 2026 18:35:00 GMT"
+      "headline": "China warns the US over threats to Cuba. What can it do? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEM3bVpVUkNqOHM0anU1TGl5Vkw1QmxlVk90N21HS1BSQzRuMi1kTXduWjFHYmswQ1pYeFFWTW03VEgzS1d1S0RnVDNPd1dGcDR1UFVWcENObF9sQ2p2cGx0YTRoS2twaXdRRDVfMHNta25oajBseFloLUxJUHNaVEE1cWx0ZjhEM3ZoLXNlVHJJSVBNZ2pmVzlHWTLSAaIBQVVfeXFMTWJLRW01NmR4NnMtb1YyOElQbzhzOExFeC1pbkNsTUVOZmJkb1NwcDZYSVVHcnV3ZzZUWFRtOFliZmN3ZVA2TW0ydXRtRFpsMUlDSmlYbzNGSE1zVGl4T2ZjdHBVbXcwYzlHQm0xSlRTbTBDMHVFRUl3YmRKUy02dWVaRjFkbjVNNmRZT1NCVnFCbl9sdE1LOTE1dG5BT1VteDZB?oc=5",
+      "published_at": "Tue, 22 Dec 2026 13:07:04 GMT"
     },
     {
       "headline": "Slotkin bill would give presidents a Supreme Court nomination every 2 years, set 18-year term limits - CBS News",
@@ -287,44 +222,379 @@
       "published_at": "Mon, 21 Dec 2026 21:17:00 GMT"
     },
     {
-      "headline": "Texas clears backlog of untested rape kits, Gov. Greg Abbott announces - The Texas Tribune",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIVk16bXA2bU0weUMzV3BzTEVpSHNlQm9FUEJkYkNic3ZRQ2NuV3FBNjY4Tjk1TXdWUnVGSTE0TjJXTFpfanFoYm01cXJnSm0zNFR4Y2hLYXkwUThWUmg3WmQ5TmlHUUNpTnhrMFhyZTlFS0RPYnhaYWxjaw?oc=5",
-      "published_at": "Mon, 21 Dec 2026 18:05:13 GMT"
+      "headline": "First winter storm on the way: Heavy snow band expected through central Iowa - WHO13.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWdfWDVOTWVsbU9FQmV3WkJKbURSVmxkNWJDQjJtekJRNkdhaFgyRDhMMzFvNDZkUV9OcDF5RDVhVjgtTTNWbTc3YmRUcXdQWDJNTU9VWjdnc1JRMTZCWVUtWFlfaTJZN0oydW10SlhadTBnNXZfRmFIVFRtRmxIQ0JiRlY0OGpJX2N2TV9uSDV3dURJNzJDbTBvYzU5dTBCcnllSmVQeTJvUVpyNm5ib0hBWTBzd9IBuwFBVV95cUxPRGVYbW9LZGRLbld0VjJ1SGNiaUo5akcxUF96QjQ5Rmt4SDhEZFJadzVTNmpyWkNBZlRaU1FaNGdKSnpIY0ZtX0JmUGVXSFZoc2hOUHdQbFJIRnljSlNDcjVjRXI4ZFhaR1piSFh3MVRxT2ViX3NvLTh4QllnNlQzNGx1d196MkYyc3dFVUp4bTRPTjc1akJwMXg5TkFiazZwR0Nkek1wT0JPUjdHejQxclZFSnpiRlVrRnU4?oc=5",
+      "published_at": "Mon, 21 Dec 2026 13:30:07 GMT"
     },
     {
-      "headline": "Andrew Mahn Appears on Russian TV After Fleeing US - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHpKRTBYTFdnS0pQZUJxRlNOYXZ4aFlGaktjdnE1amo3M2NoU0F2aEpkbVlMaGxlMmxnZGVZOWpwcEtfQzdIVzh1ZWdvQmtZRWQ0a2M1WVFKc2dEQjNvWFJmWjJKdElCc0czWnV1eGF3R3NERHNOYjUwS0RHMkNySENwczI0YVJDQkNhTA?oc=5",
-      "published_at": "Mon, 21 Dec 2026 11:18:00 GMT"
+      "headline": "Trump\u2019s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2dMZ18tdS1mLUZOaXJPV1Q2WVl1N2xyVURkRndDdUJaSzZGTF82dTViM3BUYU5tTGVFTlJMZ3RjZDVFazRTU29UaUxsZ3MxQVJRdGZSdnBJeHN5ZG9rXzBrNmpfX1N4OV9zRlQtQ2h1VmxaX2RrZTFuMVRLdE1jNHdEcnlodmtRcnc?oc=5",
+      "published_at": "Tue, 22 Dec 2026 14:04:44 GMT"
     },
     {
-      "headline": "Effort to recall right-wing clerk stymied by font size issue - Votebeat",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1AyTS1aV2xuSDVqZDJ2aDFPSGdNNloxMXhwSDZaa2RTNksyZHplbWZkVVZON1A2Njl2ekFOQS0yd2JsU1pIUGs1VVl0X3F5b3lfZEtQbTBXeTlQVXJxYndIdUl1WmpnYWREQV9uNXBuUW1YUFRZX21ieDg0bTY4dFItX29yVEF6cVY5aDBiaTlSS2pWd1BRbTFtWVJlRkZjaE9UblZlVTFGRUU?oc=5",
-      "published_at": "Mon, 21 Dec 2026 22:14:00 GMT"
+      "headline": "Gov. DeSantis suspends Monique Worrell as Orange-Osceola state attorney for 2nd time - WESH",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTjlROHRLa0VGTk0xc1EyeG9mQk5NVmJhbHc4dlF0ZXFVQlAxemlaaVRrSmtrNmJlSTRIVndtZ3luTU5sZkp5SzRDMHNHckluYlhkcWhIRzJDNVNnWi1LQTMxb0w5bTRxUUdoYVlDVnlwbzVsbjVrS0swbGJQV3BoVnUyR2thRHhEdzNrUWV0WDFGeWxIRHRjUA?oc=5",
+      "published_at": "Tue, 22 Dec 2026 04:21:00 GMT"
     },
     {
-      "headline": "Tactical Missteps by Gavin Newsom Have Put California Death Row Commutations in Jeopardy - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcWFlOHRORUtYZ1MwR3Q2OW1EUlRRS09kSDVmd0t6dmZWVnRVZ3ZDbHBSV2NTNHEtaTJJenE5MElNdElYbzdQQ3BVN2xVdGdpWFdDUkpudDFlMXFKUkhBVWtYbXd6U2tjX0ZWMjNhX0tmYU9fTE05eUFUWlk4RFdtUU1BTWRLNXZzanRoMU83UGNlMDFwZ1gxZGU1bDc?oc=5",
-      "published_at": "Mon, 21 Dec 2026 10:03:18 GMT"
+      "headline": "Alex Pretti\u2019s Killer Was No \u201cRotten Apple,\u201d Indictment Shows - Slate",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORFUzNzNSVVRNZzkyVDBkZ3FXX3hCT2IxQVFiUi1KLUJEVW9KdS1qVG1lUm5yRS1kOWd3V3luWlk1VkpkNmkwUVhpSHptdmEwbFczWmxzQjRmem8tcERoU0UxSVExNWxjUWstOUpKNHFIRGpud3ZZbVUxUHRqOGRnNlFLUmNXaWU1MUticHhTN1FqQVZ5Zlc0RmtLZWpMZFdKOF9aaXNzcw?oc=5",
+      "published_at": "Mon, 21 Dec 2026 16:00:00 GMT"
     },
     {
-      "headline": "Appeals court tosses Trump administration lawsuit challenging Peltola victory - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2tOekllZnlMYUV1ejBOaU43MWJjbmNiLUc1NXg4QXI1M0FobkYzTkYxMGg2YTJ1Mm5DeGJuLUJTUFRaWS10OEVDdlJOS0Z5ZHZvUXJOT01CbnFnR21QUGwwcUZOUHpjX0tTa1FpcURZZnBDdFQzUlJ3TXVwUTR5LTZSUDR4ZXZIbXZHSEdWRHlndU5O0gGaAUFVX3lxTE9WbE16TjNTOHJfcU55NVlzaHI4T0lLMmlMY2dtcXd4cXRPOVhXWG9XRVRwV05vdG5JdC14VmdYYTdmMFVnSU1XWkI1UGlnTlhnNnptRGFKTXlZZHZPVm9LcjA4Rm9wVFBTaUVuRGFGUlVwR1Z4dnJQNDhtR1hfVWNnaWpWN2tXc3JGX0NfS0NRTGlwNUJ0Wl9FcUE?oc=5",
-      "published_at": "Tue, 22 Dec 2026 04:03:00 GMT"
+      "headline": "New York doctor fired amid allegations of prescribing medications to pregnant patients without disclosing potential risks - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0xYVW1FREJxcEFlc0lvaGRRTjRJZEJjck94ZHUxckhyY21HSEpaVG9CdmdQUlNMcnFYbV9WcFZIV0ZFQllXeG8tZHBJTjQ5LUZEaWxJdmQtOUxXVlA5Y00zY25vYTNubTIySFQyOXAwSEhDZS10eGxpWHQyaU9LY2dhQ01KeVhUNlZIQnJVOHBRcHFTMm5kTEUxaFdjVy1JY1F1VHVRX0FqTnZY0gGyAUFVX3lxTE05S3JMcEJKeFhOUVRTRjNlYmRLcmxYMkdPTUFzV0dsaXRYYXFCUWUxeWM2UXBCVEJSUXk1QVh3TVdwY09NWnQxMFZ0RklaT0JjNGVuZzlLeWZ4bGFKUGxINktvNV92MF90LTZQVWVHVV91c29lczlpMUNFcjhRcEZfQUdRRHNKZFljWmJDY3pLV1BPcTBzMmlkWUZrR3dwd0x4SkJtNVFaVy11bTAyWXJWeVE?oc=5",
+      "published_at": "Mon, 21 Dec 2026 03:51:29 GMT"
     },
     {
-      "headline": "Xcel shuts off power to thousands because of high wildfire risk - Colorado Public Radio",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNTFiXzNGT3VoR2J2UkxFVUJHWWdvWEM3X1UwT2NNSGQ3ZWlNY1NsR3pFMmwtWUNOVVUyRFBDUFh3a0tHbkFWazNybXlsVzdOVkZ2d2lrVjIxcVFoM1VHLVdyRXRPRm1rMmp4Zi1tV3g2OTBvMXRuRmF5VUhyV2FVS3h2TkxWVlQyMnl2djBDelN5Um5FdUNwdTZ5Yw?oc=5",
-      "published_at": "Mon, 21 Dec 2026 17:28:55 GMT"
+      "headline": "Israeli PM Eisenkot says he was not aware of Netanyahu's Iran attack plan - Politico",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORko3ZFE0QllsOEJlNVRoNnBVNlczdGQ5UWxYMS00blJrS2thWWROcFcyaW84bG5jMkFmREJVVU40TWRmUkctaUNDVF9INFZtXzF4Sjk4WHA0TlpNM0ppTjVld2RnSUdQU2NYN0x4cDk4MHpVeFlocWlwOUxxUE9PZlk0WHEtOFluZEx5Ti1yQlNLVFRHVUF0Y0R6N2d0WVlwTC1INktkS0pTUQ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 10:12:00 GMT"
     },
     {
-      "headline": "Schools are grappling with AI policies. Everyone has a different viewpoint - The Seattle Times",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObE55TFdtTGw0cmo4c0VJaHVWd1ZzYS1xd0NMVXZBLXNPVW9Id0tReHJJSk5TNHc0RXFQVXFJX21rYTVENHhJVGxVUkpVOU9GdEQ4SFgwZTlseEZRclprOWkzRThhNkdVZjZvQU9xRkhOeVlvdG5XRENXMm5abm1iVks3UU9rSnY3UmxKMU1abVFtd2lUbHM4WG5OMXl5elBSdC05bVc4dkxQNndXLTRTdXdGZmhKS3RG?oc=5",
-      "published_at": "Mon, 21 Dec 2026 14:00:00 GMT"
+      "headline": "10-year-old boy bursts into tears after learning foster parents will adopt him - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkxRbFZIZndsLS1yVFpGYTM0YXQ0cXRnNVBmRVgtbTcyQ0FFM0ItNEI2QjFxbF9QOFdRWk1iTGpJTUZDUDUwNGpIN1JrUXBmYXVUYkFNZjF2M2ZMdE1oSi1yZXI4d0dnVGFhRGp3czExR0dDRUNlWGdEcXpoUTVjeDhVQl8xdThEa1c3cFMwTlFwVlFMRzRKTTVfMGPSAaIBQVVfeXFMTlQtRWJtVUdjeFV0Rm40aGpybnlBR01YdXpuOXcyN3l3QlctSS1Ga3gtSGZjQm5vVXBSb0N5VTdxVXFVbXRWMFJMTTRGUWdBQjZITlRHWkYwSVF2WmpfOHhMR3hnNk5oZEdvUVVSbzEzS1N2SWIzU3l6aFlhZXlHbFVLcDNsVWwwaHBacnlRckZOR2Y5TGd3eEZTQk1RTFg2Vlpn?oc=5",
+      "published_at": "Mon, 21 Dec 2026 19:03:36 GMT"
     },
     {
-      "headline": "New Jersey shooting death toll rises to four after grandmother dies in hospital - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNREpaRkhnclZ2bDdDQzZvT284Z2pPQWxoaUt0Z0UzcW1JUFBNNUxzRVItMXEtX3lzSVpaeWVnNGxpVFJhSzREajB3X0Ezb3pBeGllbEl3LTVDSTJKMjRlVFphckw5V200TkJyUWhzcXd2M2ZIR3RXR1FCaDl4bGpOelk2d3Nrdw?oc=5",
-      "published_at": "Mon, 21 Dec 2026 20:17:00 GMT"
+      "headline": "Deaths among homeless Portlanders decline again, for one main reason - OregonLive.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFVIV21nclZRSGRMVldwd1ItMDlPblliZDdzSnUxNXEtemFPa1JrUFh3R1YtSkxMaHdQMEFqUlQ2aEtocEhNTVFlajhlY3JYWUtZdWhjN2dhRGVOX2MyR3Byb0dhOXlwZmtuOVFuQUcwcklwVFptWHJEcFdBeU5hMHlSU012VnFIOVU1Si01aW5KMy1XclNRT1p2cTY1ZnNxdVdaYS14Rkc5VFF0WXNrRXFhNWhRV1k?oc=5",
+      "published_at": "Tue, 22 Dec 2026 18:54:00 GMT"
+    },
+    {
+      "headline": "16-year-old girl on scooter killed after being struck by Virtua ambulance in Pennsauken, New Jersey - 6abc Philadelphia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa080ZVJzUlRxOHRvMWZVdFQtVFZDOVhfQklTLUhSMmREVHhpTHh5ZnpQeHVOQlFSR2pYWmpPWWdMa1JfTy04R3U3QzlwcEhlQTE5ZjJSV1JGS01fdXNoYmRNblJsYWlWSzlNb2hQTmJ4YXA4WHAtTjdjTW5SSHJ6Q1N2VDh4TFR5c0hSZlNzSExfdFFPR05TWEtxamU1QXZSMk1nWElFbFpZdUdWX2loU3MwSFpBNlRJ0gG-AUFVX3lxTFBLc2cwTXlEdlNoZWVEcXJTNTBtc0M0WUwybTNZZTNyZ0pLQWlKOGxxWGlkOHVJaEdnb0Z1aDhCbm9ZWHBEdjBOOWthUlpQc2s0ZXM4a1htcGVlR3dFekZWNFJ0RkUzSk1lSWlnQUI3aG9xYW1IbmNEaDU2aXMwRndJeUU2REkxUjBZTDRUZ0RKc0p2TWl4blVRMWtTeS1RWDR0OUpZcExCQWRubzAtTFhRWmxwUzdtVWdXNVZFNHc?oc=5",
+      "published_at": "Mon, 21 Dec 2026 13:18:01 GMT"
+    },
+    {
+      "headline": "Resident calls police after seeing burglars on camera at L.A. home, but they got away - KTLA",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaW04Ykl4T3NlTWJfM1hHSGZBMzl0VW1iaVowUnJXQU8xLVB3NV9rSk81MzBNbnB4aUFNZGhJb19mdzRoV3FjdEpCNXV2TW0zRkZ2SWJBVFlPcEk0T194RWRVb3pFaDhKSUZuRzEwR2wwZmppSmpiR3RPeG1IYWxudWxaZzlSYVJRNVhrQjFEWF9DMFdVUUhSVXlYOGVKekJWUFFoN2FPMU1JSWFwS242RHZUVHg4cms20gG-AUFVX3lxTE9fRjJRa2s4Y0JsTWhLNTdjQ0RDRHhfRXM3Mmp4Y0RQOElVcTFVNV9jMTBLTWI0d3lLWmJSUjFfYkE4MlliMEptRHdFYXZCdW5YWjQ3TWJCUHBlajAtczI4ak5pc3h5Y0dtLXRnREluOUkzM2hGLWljQzhVb29lVFkxZDZfa0RiZXA2aG9waGdiSk4wY3FCSUU0ZzhQOGRGeUhxbXZpZ0pzX3hfZVhHeERpZXc1MktFNjBGSkJnNEE?oc=5",
+      "published_at": "Mon, 21 Dec 2026 15:30:31 GMT"
+    },
+    {
+      "headline": "Scoop: GOP mobilizes to save Electoral College - Axios",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkJPVC12NXNZcktCbFhCU3N4MFpJaThaa19PUGpjV2k5Rk10UUF2LUdFMXQ5ak56bkJtencxczNsM19INFE3NzRDcUxKUjluM3R3ekt2RVhOU0VQT0h3NFNpZEdUcGN6Y1I1d1QxUE8zNEZab3ZHeTJ4TFhGVWhCSVNsYlVpY1U?oc=5",
+      "published_at": "Tue, 22 Dec 2026 09:50:22 GMT"
+    },
+    {
+      "headline": "Trump replenished Florida disaster fund after DeSantis spent it on immigration - Politico",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZnNJV1A5U2cweFFSV28xdzZQQ19IdmI0ckFTckRVRG1UMUlZZ2dUbzBBWm9VMW5qS09rTl9oSU1mVjNfNmtIMHUyTkpiamVzd3BBR0dqLUN4R2V0ZHd1Q0pmcWQtTkNOUnhsN1JHTjg0MFVYOU53a2J6alZnVlhhbHdyT0dqaFBhOGc?oc=5",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "headline": "Morning commute in Western WA will be \u2018extra slick,\u2019 forecaster says - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZUR6OVdqa2ZvMXNUU3UzXzZPOC1DblV3WVhQVkpwSE10SUVRRHpHb2J2dEp3aFVOV2hxYlRhT3l3NnYxZmVsbHZJaVROV29IS0hjSlhKVFpiaExMcGFPWGZrZlJqc01LY2ZhVktZZjh0ckNISmsydFhWRFpOQVlIajNiQnFlUXprNU1fWEs3QW0zektFRVcyTzNkWC0zYmpSb0xvYVF6YXhleWwwN2pwUUlfT2FpdUk?oc=5",
+      "published_at": "Tue, 22 Dec 2026 02:23:22 GMT"
+    },
+    {
+      "headline": "Travel windows to and from Tahoe are narrow as big storms loom - SFGATE",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRkdSczFBMmZmNHgtTVBKWV9OX2pjR1E2VUpNWXVKTEJTUGFzTndfRU1aRkpJMVZRTm41eTZGY1VMb2ZXSmM0V2Q4eHVpeGZvdGU0RWFsTW9vRzFsaWxrYklGN0FRUUFIdnpxbkxmVkRqZ09aYkNGRFByZ3NwbTBrU3htbFBlejhC?oc=5",
+      "published_at": "Mon, 21 Dec 2026 20:09:27 GMT"
+    },
+    {
+      "headline": "The Bay Area is about to get slammed by a barrage of atmospheric rivers - San Francisco Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelI5NlJMeFdTbjB4QnAtbDN4ODNid3RJbFpabFhGVlZNZG54T3VlLU41c1loN25vdGNoQkQwWldoMHltaG01cGlmUXJidGxtTVNhSk1PSEVwZEZjc3ZQcF9ZeE0waWRTQ3J3b0wzbWtvZ2lzYnBlaXd4ZVIwTF95aEI1eE8tTGwwWG90NldsLXV3MGFOc1Fz?oc=5",
+      "published_at": "Mon, 21 Dec 2026 23:49:42 GMT"
+    },
+    {
+      "headline": "Thunderstorms, winds to 60 mph: Severe weather possible Wednesday in part of Michigan - MLive.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUN6bWFYelM5SVV0V2RXQVVUdjFoMmV4NGxmaFd0R1VQZ2sxckJ2LVVxemxySW0zZHdURDJjRy1TUmRYWEFmbkZDVC1ROXdPZDNZVG4zUFJ1TEV5S2JEcjI1NDZpbzVzSkVsVkZub0VrU3J0YXF5RHFCdnRfM1pZVzBaYTVwQXhyZWdlLWdDOTlHc2t2NWoyZXRGVG5ucms5NUliYTBhWFZoaExvM0pKTDB6bmg4UHc4WWdGcktYSE1vcWx00gHYAUFVX3lxTE5EVEc0VDFyVmNpcnVzalFlREFKWE5ZcERHSE1qRFNYNTVnYmNwU1lWem9udkdWTVdWTHRNOE9Yd3plR1VtU09QeE9SLWhDU19CMVNFc3BNbThzRFljTmNZZFdQNHlYeWNxdmU2Q3o0bkNFbnlycHRDd0V0bGVXYlhScEx5VWRyRHp3RE1rV1RmcVdRZ2NQMVNhR2I3NXctREc2NnlzZ2F6T2dOaG1JWFNTRG1lNk9MTFZXcmJGaDAya2lCbzZRTHlQajVrQ1paWDc5OHk2RGdvMg?oc=5",
+      "published_at": "Mon, 21 Dec 2026 18:35:00 GMT"
+    },
+    {
+      "headline": "Chaotic conditions on Oregon Coast causes flooding, downed trees and power outages - KOIN.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdFBscklTRnF2ZHFZZ1Iyb0FIbFZDR2xIcDdOQzlpemlPOXJWeXVQbnV6cDU1TDVPZVdaajlEOG11S29KaXhtNEdiOUVTLVJxUFIwSUI1dmp3WGxCZ2FwUXJKb0lQQVJ5ZjBmZVlZSEl4b1k3NndCY2h6VmEwY2hXTGtqUlc5R3pxdDM4cmZvNDNsRkl6bmRVSlFnTUFzQW1ncTJOUVA0X0tmLUE2TnVEN2UxV3ZsdVRsdDVxSXlSZ9IBxAFBVV95cUxNRWcwNXZBdU9CZlZORGFUOEpkbHVJVHZGTzZLeWpEc3g5N2xKVUl1UGZGRFVpOFlRRzJzTFhXb1AzeXZ0TU5YV1RSM0g4YXI5LTN4dldXQkR5RE01bWxDLWU0OGxmQW1jQjhrdmlUalh2R3RiMDdDMDd6WWEybHM4YVg2NHpkaUlJU2l0SHpodFdELXRra1Q5dnl0dnRBV1pRVHBycVh2Q0pKT2MxSEJiaHljMzJnWU5XU214N0d6b3FlR1lX?oc=5",
+      "published_at": "Tue, 22 Dec 2026 03:40:49 GMT"
+    },
+    {
+      "headline": "Congress approves warrantless surveillance \u2014 but swears change is coming - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BZWZIZzMwNnVFN0tvODN4cVNMWjRBZy1JYWlMMXcxa29Jcktlc0t0a3lfT1pvVTQ4VWpfay1PY2tlQ1BWMzhWVDFhWFJBNXVEZGZ0VkhXbF9JMTFoZUpsQWxCMnlyTG9GS05sLWJpTW9BMFVQbHVFUVNLUQ?oc=5",
+      "published_at": "Mon, 21 Dec 2026 22:37:01 GMT"
+    },
+    {
+      "headline": "Ex-Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmJmN0dvWWRBVlh4MHJmTmlSQVFBdWU0TGd6N1lwN0RhNGRub2hMT3BYQlhCOW9Ycm9jWS04RlVCd0RlSzVJOGtTVDBpeG1DcmRxMS05TjJPUURXTFdXRmxadjFWbFNrb3gzVUNzWUJoTWRDd1RqelNYZ2k5UzJfcElIY2tYeTZ3RXhtRXFjMVE0TVZQbVJwZF9ybVB3QjIxNDl3Ug?oc=5",
+      "published_at": "Mon, 21 Dec 2026 20:19:32 GMT"
+    },
+    {
+      "headline": "WEATHER BLOG: Kansas City to see first snow of the season, but thunderstorms are possible first - KMBC",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMFFkbXlzTWxhb0ZCU2dRMHA3QmR4YWxXTUJvSEp4RFRYdnoxc0ZhaldfejVZUlhDU2VJR3VGUUkycGZrcHIxNXhwWW9iNTVna0RqTGNVc2FrMTZxeXhDY2VYcFB3MkNlcFBrWFRzZk9FRVBFS3ZVLTVwQUZ0aFFrdQ?oc=5",
+      "published_at": "Mon, 21 Dec 2026 19:08:00 GMT"
+    },
+    {
+      "headline": "Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUwyMk9Ta0VuUTdvMTlsbE0xOVFFX0RBcUl1bG4wdjBmU0s2M1F5VHpyYnNrbmdIemFpQjBpS29Lc2dkX21EVm5MdEVZSWc0bFFjODIxR3QtZHI4LVpMaWM1TDdYVjRQUHVFOVNPSGZZWmswajdIX1BLcjhNWTlDYUFmWnNRdw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 10:00:34 GMT"
+    },
+    {
+      "headline": "4 Men Charged After Florida Camper Is Fatally Shot in Tent From 160 Yards Away - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbG8yOFhHMDhWWl9BVVRFTDFKT0h5YmZmcUF0SWNCb0tHaXRfb21XcklJQnJET192ZVVzczg5YU1oV3lLTXRxTEVHVTE3cWlPN1hoS1NKbzB1MDlxb2d3blhFQnNwdWJVZjMxU0pOY0J3dmJxdHNsTjVVakVVSk1oY2xR?oc=5",
+      "published_at": "Mon, 21 Dec 2026 18:41:40 GMT"
+    },
+    {
+      "headline": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWmJUUWNQclhzZmpzMHFSZHJEWjJhNXdGYVlmNUNraS1hUUZkeThZSmg0UTZYcjJDazlxSkh0dVA5RURiN0J5dnlqZjVhWkxLY1ppbmtMLWZJTGUtcm1nSTJ5a01OSFcyNFMwTDBmZkpacHAyWUdvVWFJRWRFNjBHeHgxY092Yk1oM0tSaS13X1B4RHlKWnZyTXkwdlItSWMxdzNMTU5zZUxPWkFZV09yMTNLSG01U24wcVc5WjZlZm9Sdw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 01:48:54 GMT"
+    },
+    {
+      "headline": "A by-the-numbers look at California\u2019s economy at the end of the Newsom era - CalMatters",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGRjdCTmxzWFM2YkRmMlZHeS14bG5ja3BqVDdiUFRSMDNuX3JOdU5VYXVXUlBac3h4Uk0yZVR1R0x3X2dwNHFBT3lWMGJETUhhSFVPcUxEZldpeGZ1XzNHTmNaVV9icnFLZTFSVWJwS0xSVGhOLUE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 12:55:00 GMT"
+    },
+    {
+      "headline": "Senate Confirms Dr. Nicole Saphier as Trump\u2019s Surgeon General - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzc5Y1JnS1U2eUJHelB5SF9ZU3hxNVByTTBleDUwb0NfeVhZZjhjdWtnQmZ5ZW1CTHZLSkM4S3Ffd3BIdFVzNnk5bmVrZElvNU1fWHBKTlN5ak15VXFfTVlCUHdOT0ItYlJFMS04WUpWcktaRVJvaTM2OVpreUthWVlfUQ?oc=5",
+      "published_at": "Mon, 21 Dec 2026 19:04:44 GMT"
+    },
+    {
+      "headline": "2 men charged with illegally dumping towering \u2018wall of trash\u2019 in the Antelope Valley - KTLA",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZE1LZXhlUGY0OXpVdlNjSl9KYlRYd2FsYTFrRFRIdDNIQUhidC1WX0NHQXlSSFpaQldwdXhlZTcyWWhDZDJTQThuYVZWbUhUckFFQXhIVVk5Q0dOTFRiTFlKMnFsWUhUQXZJWWRMSEdXb2RfamN5VzhOMjFWVnlFTFU0dXNVaDRlRG93akZDN1E4LXBuazdTNmVrZ3pkczhkWlVtTVV4MkZKOHBpZ1dzNXBRM0NnZjDSAbwBQVVfeXFMTzBhZzc5WEdkX1dzMzBoM3FWcjBFakJaWjVxNGtmay10bWtWYUZpYURVbWdmMUJRZlFRT184NS1pRXpwbDN2VzJGZnFaNm1PLWUyN0dJY056akZYd1BGVEdxbmV5TTFEWDZfWGw4QmtpVE5KcEY3RVo1bFdJWG1DMC1JVEZhVUltWGFYZ2k5UVlKUHdkSDNQdHQ5T2xNRWZpMm80eWVLVmNBWGRnVm1oUHBWSHZxMExBa2Q3ZDk?oc=5",
+      "published_at": "Tue, 22 Dec 2026 01:20:26 GMT"
+    },
+    {
+      "headline": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
+      "published_at": "Tue, 22 Dec 2026 17:58:24 GMT"
+    },
+    {
+      "headline": "US military conducting training near Cuba, Southern Command says - CNN",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVZXRTJqMGxId0wyQXlCSGxsdWdLbTBKUnZZVEY3WmhjcWYxZV8zLW4wWjZoWm5QQzRMZmlrMnR4d0FrYmVxNnlQVHgtWUhnanpKaWVSQ0tJclU4NFBMbUlzaV9hcEk0cXZWSWhqcXR6M3E0OWxqSEFGRWRocklYZy1ETQ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 06:42:28 GMT"
+    },
+    {
+      "headline": "California official sounds alarm on \u2018wacko\u2019 human composting burial method as Newson-signed law takes effect - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYjd2RklnckhBTzZVYlltTlRuUjJxN2NKejdEX21YNGRRUXg1Z2FNRUwwd0RJLVB6TldEamJ2MGNfRV9ISDRNd2NWYWJOR3hCemFrN3JManNaOXNxcjlKMXVRY1hkSTh0bnJ0RHhNOTFkNTBRbzRCekRaNFVTME9BclJsSFE1bnh3RnVVX1VoVFZsU19iczBLaWU3WG1SMGRESzZDeVc4YWlnM1JsTnFDa2ZCSkJUcVQ2UElIS0JzYlRiOUtULXVPbVFn0gHPAUFVX3lxTE1IV2hHXzgtUUxKZklob0hrN2dWYUd1NnN6VFpqLTJld3ROVW83X3dGdHdkei1HNGdmSzZyRnlGZkdYYUxIVkJvcGVMUWpRZkRnUFBSWjdoV1NoNm5kekNJaHdCRFFTRjAtODNBWlZoWUJkUjhyQlJUUHJYUHprekhOcURmdDFuMS1DTTA4RTJEdkp0NzJlM25SS3lnTWFTeklQeUF1VDB4c1lndTNqZnFiX1RKUnZHc0p0ZkVRNjZENGJUZWl3UnZwSHlGRUdjWQ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 13:41:24 GMT"
+    },
+    {
+      "headline": "Drone strike in Iraq kills at least four as Iran hits Kuwait base - Euronews",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHFTWHo0RFRVYmF5aFMwQV92REhCUkFHNFQ4cWk4MFczSWFKSGQwQmpzSzEyVGdOWVgtWHJURlY1UkhpcFhhRmhzZDR5OTBoM0ZQN1hDQVZCZVdRcUd4LTJMUlQtcUo3UEx0REdLRmtNMHZWSmVLa3JXcW03SHl6V3JoanEzOE1FYTRyeUI1dnEyMjhvYUwtbkl2eDQ3YV9xVXBv?oc=5",
+      "published_at": "Tue, 22 Dec 2026 13:44:12 GMT"
+    },
+    {
+      "headline": "Far-right allies push McEntee toward a 2028 presidential bid - Politico",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb1owRVlXWF9TX2QyX0RTdlpIN1BKaDlpQlpnZTh6OHBvVmxKLV9qQ3BhRHdKbXJPOUJXZUxfT1lSMjJ6cW80QWk4YWUwdmgxN1gyWU0xRlc2VUZQbTlxVWM0LVZ4YlZ0SUhPVjk0Nkw0WFVuM3QxdGgyTTBuTDY2RXhWeEE3SjA?oc=5",
+      "published_at": "Tue, 22 Dec 2026 11:10:00 GMT"
+    },
+    {
+      "headline": "Judge's ruling flips Georgia midterm House election to Republican incumbent, narrows Democratic majority - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOGhzQXV1WGFxTndwMVhPeXJneGxOVm4zdGxlblhLc1Z1ajI5bjZuV2ZtcGFmd1AyZ2RWRDBmVFVjb0haaTU1cTc1Q1N3cnMweHRoZXYyLXN1WmZyVi0wREhfcGxjTVV1U2VQcmIxMnctanZGQV9DMzMzbUFuYXh5X0wtUTAzTkVJeWZ5cDMzUjBxZUd1V2xqMVNPUkxMU0F3dHhxVmVoLVpWYTAtS1pHa3Y3dEViOGlobnMtZEh5RmJUNFl1bmZaZDFEbmljblpWWVQ3R29Ybw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 15:58:58 GMT"
+    },
+    {
+      "headline": "Vance under siege after tough Turning Point - Axios",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZkdfTW1GRzktQjlnTjFWRGQ2N3hORUFnYW1jQ2xjSXZEb1FkdjVaYnNJNkpXSWxKWW5KS2Vwa24yRUViemNjWVU3dGxLUjNlRVE0aTEzYmhoZ2xUMktQaUpIM0FYVmtIc2VnQ0otdzZ4bjB4TjRnRElkR0hfMXU3alhn?oc=5",
+      "published_at": "Tue, 22 Dec 2026 11:08:35 GMT"
+    },
+    {
+      "headline": "Republicans bid farewell to their majorities in Congress \u2014 possibly for a very long time - Politico",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTVM5dU5KQkxsOWtFRGU2QWd4TTlSVW9JbDl1MDNfYl9lX3k4OGlDSTUta1UtaE9yRWl6d2ZJd2oxM3BkLVd3ZWMzd0FKblhocXZJTDNMaS1TRTRpZ0g2VzlaUG40RjBNTmpJVHNWakV4YXZiVW1weGJ4cTlwWGhQTmtjQlY1VGU1MVE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 09:45:00 GMT"
+    },
+    {
+      "headline": "Democrat pitches bill to remove conservative Supreme Court justices Samuel Alito, John Roberts, and Clarence Thomas - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVkhoMVhteGQ4V2tRRFVMTXBlWTUtcDRUcHFya0U3bmxkRDlsMGgtZ3N0RXlvdmpQN2lUYjhhY3ZzTlhsSkRSTjVWVmdiRERoaUhFSVhubVNGVzd2WWU2bHRHcnZEMU5tNy1mem9OeGZLVFNJaHl6TERQUE1vb2RrRm40ZUhIVEVzSXEzTkFzVloyakUzeXlUcC14TEgyX09tNXRvZHNjYTUwbWlpR0pXSGp5MDRBOEZXeU1aN3F6MWJRaDZfNURMNmt0ZzZaVGM?oc=5",
+      "published_at": "Tue, 22 Dec 2026 12:19:25 GMT"
+    },
+    {
+      "headline": "Winter storm threatens holiday travel in US - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xXzhidmE1eFlRMVVBbS1nd2lTMlVOSzI3TVFxaF84UGx5QzV2U3J3R1RnME5hM2J6Z21mT2pNNFE2MmFpRVdVeVBxMEFZQ182X2w0T1BXNlc?oc=5",
+      "published_at": "Mon, 21 Dec 2026 18:03:26 GMT"
+    },
+    {
+      "headline": "Jared Kushner says Europe and Kyiv must make security compromise with Russia, or U.S. won't guarantee Ukraine's security - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVlhZSXh6dVJ0U2otS2xPN1FiaVVlalVPcFJqTlFaLWttOXpRTFRXY3BBZmYzLW1HTHBaNFhOWkN4Z2hEcGVNUjRCWnZKYldiTW4wVUJMWTJtOU5RUjRBSGFQakN1aHZWU1htSnd2T0Q1OVBPblFoWWVERXFvT1JsdElkSGZndVZpYVE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 15:38:56 GMT"
+    },
+    {
+      "headline": "NYT Reporter on Working With Cornell Students Covering Rape Allegations - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYTdBWHZyQ0dDbGJPb3N1WUhEMU50NHBWUzdnS3hlNEp2ZXNrbUJvMVU4WE43M1pzbTdQYWJyQmZxY3hqdDE3LWtFOEF4Q1kyclhuUWZqM0p4Z2N2eFlwMnNhTVRvZTZTTlVDNXoyek5hTlZ0cWdMSXdfNW9mV0x3Sk1LaXNiMms3anlGTg?oc=5",
+      "published_at": "Tue, 22 Dec 2026 12:32:34 GMT"
+    },
+    {
+      "headline": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle's airport - ABC7 Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2J2Q3JyaU40dzVrNEFpTHFfclJSdXhFQVdqZ2s0YkZUTXNiaWt3X0tlQjltOWZWWGMyZjdwTkl0eHdoZDN4VWVxbmFjdDlZYlRFUEhaM1lDZV9WcUhGSXNoSTBaaklTUUx3SWZHTGRsT04xOS0zS1pIa1NmM0xjd2hhbjRpVmtzQW1BNWVjbTZ5NG9MTk1kQW15Tzd0cVZG0gGmAUFVX3lxTFBLMldpS2J6YndZWENXUVUzdDh4NUxJYXNvbWlqMDBsMGFZOHV5RTdhWDN4eE9vSmtDLWVYN0IzOXdiQjl1QVBka1RzSkJiVW11YjR5SVFNci0ta05JbjU4VlBmdWExYVdFbzkzRllxd0Mxb0hvMzhZRGhsWjVhbnFiV0p0VkxITGJFV1BQLWhGNVQweVZmRlNpVnJYRmdnUER6Y3doT0E?oc=5",
+      "published_at": "Tue, 22 Dec 2026 02:49:16 GMT"
+    },
+    {
+      "headline": "Trump and Israel\u2019s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks - AP News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 16:55:00 GMT"
+    },
+    {
+      "headline": "U.K. man gets life sentence for drugging, raping wife and advertising her for sex with others - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdndZWDFaLTE1REJuS0YyeW5qVHh3OW8wV0lfSkJuQ2dZR3pZV2ZZOU00MEktTVh4dzRtRFZKT3ZvYkI0RmxwZzJFU01PMGw2cEo0QmpqMzJCNGluVGxCT2RsekplZkFyWEJjdlhObExaaHpiNjUyUVhYelBsZm5NcVF6M3hJdEpSUUtCWHBjRTRyd3lQTFNEZldpYmFlcElZbnBOaWxwUVNGSUU3a1hobFVBYzZCY3VaTG81SnRCMVpqSWs?oc=5",
+      "published_at": "Mon, 21 Dec 2026 21:03:40 GMT"
+    },
+    {
+      "headline": "Trump administration wants to pay some parents to stay at home with their children - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTl9oUk9RZ19lOFNPWElZSjIyN3NuUGczV0RzMGlXYVFycHNQYTN1MGV4Rk5MRzEza1pFZkZfRXdubDUwTXh0bmR3OHVTbXpZNXlFWl9tc09XanFWZ0F3NGEyLUUwV19henU2eFNKZTVjdlV0QTlXWURNU3Z4Q3JKWDZKQ2RtQUJSTE1NZHhnTHhJRnFMdmZHSlhoQWdEUHd5VmFlNXlnZ0dBMDZYcFFsV1NNX1RmdW5LbEE?oc=5",
+      "published_at": "Mon, 21 Dec 2026 19:46:41 GMT"
+    },
+    {
+      "headline": "The CDC says it will reverse the spread of measles. Here\u2019s how. - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWpwUGVaVTNkbGJHanY0TGFyYlg3dTlwRHNQZ0VqVnJ5dkFiQ1lBU09URlowOW5jLS05UVNDdjhLVWx2T3hDRmxDeHltcEZZdTQ5ZmhsemgxQ2lNdEhLSkItNFZxMzRxal9McDNPUGlILXJjZzVncV9UQ2RQeHczc2x4N01FRTJOVmthY3ZwYXd6VkU3SFRnVnV2NjAyNnd1clE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 19:20:27 GMT"
+    },
+    {
+      "headline": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oWFVUZ0hlTlZyYlRqNDd0SldPSkFKcWQwZ2hvTUo0ZDhZcVBNaEgtZ1hFc2FvOG5pSEJkMGYzdFJrWVpDU0pWX2E1NWc3enF0a2ZJNmtUVGl6Qms?oc=5",
+      "published_at": "Mon, 21 Dec 2026 21:30:34 GMT"
+    },
+    {
+      "headline": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YMEUtS1oxNU9CNDM0YVczN2g3V00zNFdWYm9kTUQ5bmRZM1l0YzBkZmk5d3BxZVg3VnFlVTVZT3Zlc2pfVEtoMUcwZ05mNFRmQXVFZGVqNA?oc=5",
+      "published_at": "Mon, 21 Dec 2026 21:14:19 GMT"
+    },
+    {
+      "headline": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS3JqVWlCMFM3ZEVKa0VTWF9jOF9kZGtmbDk4Tmt4NWhFWHo4c2MzaUx2Unl3RC00VVdqZVRjZV9VemJCYkxHUWE1WGNfNTRpeS1jcHFCZGszeFQ0cVE5RFNIbVFfcThmVlFaTk56WXN6dkV6VWhJenFKUlZCRllXVjdTTUMyUHRSUm1Ja0h0Zm5QTlJHVjk5d1RJcGlwb1dOVEtteVkzcHlpbnA3UDhGcV9rYmZKMHUyRXBNWXdlak5qWGxDblVyTVYwNDVONmZ3dHc?oc=5",
+      "published_at": "Tue, 22 Dec 2026 09:04:33 GMT"
+    },
+    {
+      "headline": "Huge mosaic found at \u2018world\u2019s first university\u2019 where Aristotle taught Alexander the Great - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOFBSOTdfUHRuZnVpamtLaXlaTFNEQXFBa3B3LXEzcXgwSi1ENFJtMnowUUljUHpIRTRpUDk0aXl0QnB1d0ZWeGlfdldvNG9qZWNZYXRuTnF2dEVrcXk0WDVqS19KRkVlZVZHUTRzR3pGS0VEa0dIUVlaZ3Z6NElqV0FBUHAyR0xYVEY0SktBSXFKOFE2ZHhDdmo5WnlGQTlGUjJKLTJOWWx1UWlrVU54d2FER2NQY3Mxd0hzY3BwZnhyUQ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 13:08:00 GMT"
+    },
+    {
+      "headline": "The legacy of the outgoing Congress? Little legislation and waning power, experts say - NPR",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfdWVDOFF5MU8td25rWEUzem5wdWZCM245UEdVeThQYjgtLTJWMl9vdFJlTHRLLUxBSHFOOGFiNXZYdmVaVFVkMVBlMGRrQTVjSEpnSWR5M1pIQW0zSUhya0ptQ09XRlZocGp2eTJfcDNhclFa?oc=5",
+      "published_at": "Tue, 22 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "headline": "Judge recommends Luigi Mangione serve his sentence at a medium-security prison close to home - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ05xR2t5M01FVGtSaHdEejQxMDZZSnRJeFRfYnFiVFd2SWFqeVpFQXFaLVJWQzVBd2ZBREtPQld3V2FDZUpQQ1lUd1dsYU44LW4xS1YxNFhMMXphTmRUUHBRUDc0Qzc3b1pycFM4Tll2NzkyeU42VTNsbzNHblRZNzJjQkVkU3llREd4X2JXUkU1QVlCMURkVVhvbXPSAaIBQVVfeXFMTkVlTlRhWFhacHE3ZzRkUVdXXzl3NGROeGRvREZvblpaWWVLRzBMX1plSVR2eGM4RUR5b3BrVjFsT3FMNmZyLUM2VmVEX1M3QTRtc1pZdjNVY19GZ3hBWjhEWkNaM3d5cEJVb0RBWXNfRkw4Ukhqd19kWXI4NTBlZzZHQmJmU1BRLXUzNkR2V0wwbHJBdHJkUEY5SnBvT3JHdzdn?oc=5",
+      "published_at": "Tue, 22 Dec 2026 01:19:37 GMT"
+    },
+    {
+      "headline": "SO 3458 - Organizational Changes within the Bureau of Land Management and the Office of Surface Mining Reclamation and Enforcement - U.S. Department of the Interior (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR1pkaXZjUlUwa1NHaHpsY3E0Z0dHZ3B4YmhzVzBLcU9QQnlmNjduYUN2VTNtWnl4d2pWMGh2STg3LUdOWjgxaDI3N1ExNjZfLTZNa2xYUElxWndfWnJib3Z0T05xbko3VHNqZG0yN0M1dl9oWWpfaDJHSkRPeTd3dGd1RlNyNzBiREJHd2drQlk1TThELUlwVEJmZWU0bGlBdFNwd0ZBTnNHUnhmOEJXaTBoaVhQcC14?oc=5",
+      "published_at": "Mon, 21 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "headline": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: \u2018I remain fundamentally bored by Trump\u2019 - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ0xMLTdwRjhMNEd6R2M5RmFuR2hwT2Q0Y3R1V0tENnN5RXRPRG1KZ3JGdmI5U2wzc1dXRVAxYndzS3lyaVlJSW1TU3YyQWxiWnlzeThyN3VxWXptd0RoRC1EaU1VX185cVJfMFItbzFHczZqeFdGUm1qSFVKZVJHaThEM1VpRGFRSllBRHZDMA?oc=5",
+      "published_at": "Tue, 22 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "headline": "Anglo American mine\u2019s toxic spill into Chilean river creates environmental crisis - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2VScjd1Zl9iaHIxZjUwSmlJNWM2M1p2SDFpT29jelBxN0tPc283bTVKOGwwQWl0Y3V1Z3dmd1VqWHo3S1Y1WkRIUllxTkZfc0tTLV82VDloTVhobFZNanB6VVFHS1BVZ0JPd2hLNzlMcTlIc3gzZkVZc0FvRWJXUHJBMTFOdXFQTjFmTk1oUFllQ3YwNXNF?oc=5",
+      "published_at": "Mon, 21 Dec 2026 04:51:00 GMT"
+    },
+    {
+      "headline": "Parenting influencer Ruby Franke, convicted of child abuse in Utah, not granted parole - PBS",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU1ItRm5pbVptT0MtcnRJcy1hb2l5UXptWDVKcjk2anJyTTRXYk1hRHZzbjAyeDY2X2lsR3IwSVFIU0k2azdtSzVSaGtGRG4tdXVwVlY4SFQ4M3FrZmN6VmFBUG5HampycW50UnVSLTAySGF2V3RvQnZzX0FMUjBQbEE3UWJqUWlmR2JLVHlNSVRwY3RDU3l3MjlMNmNvVmx3RWcwVVdWLUQzNW1CcnBqdUlYLVdobVZvZjFtcQ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 00:43:51 GMT"
+    },
+    {
+      "headline": "Russia\u2019s Crimea crisis: How is Ukraine striking the Kerch Bridge again? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWFfaWxpZVF2WUdHYkNBTmFZblRlOFI3ODhzNlhOTUVqOVhVSzl0UHVCWjNqQm9vdVJuOXVBQ3FlUzY5NHAyeWdXbzgwZ0VEdGRhcndYZ0FpZm45Vk5GakI4ak5ORWxIT3JMYXZzVndIV09wZGRRU3VHT1R4X25udWIyMFZBRnc3bWl2dFlxSDJwUWVvWDFRcWQ0YUbSAaIBQVVfeXFMT0Q2ZVNPRDYzRmZfYVREV2YxbGxjZHBkbU9QRFdvOUFjV2FNWGpsNTZtMlM5eUw1Yi00enlNRVFhZE1pa0Z4N01lc1RDRTFsRVVIWG9wNDlYdWFCUFd6MktlRjNwZEM5RXc1a0pXWGFiS2sxV0VMMHVnZmZaejZFNmlzUWdzWDJOUmxSbHNyX0I1OEpta3JYSUlVNW1jMzVmMFFR?oc=5",
+      "published_at": "Mon, 21 Dec 2026 16:47:27 GMT"
+    },
+    {
+      "headline": "Tens of thousands without power as winter storms threaten year\u2019s busiest travel day - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+      "published_at": "Tue, 22 Dec 2026 14:03:16 GMT"
+    },
+    {
+      "headline": "Assassinated scientist led Iran's chemical weapons effort, sources say - Axios",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFZBeUdKNkNWUUJXcld3bE9ITkdNVHVtUjdxNTdNTHdFblJud19qOFNwdFpyWkZhdTFRRVB6bVZ0TTg3eUswRW5jUTdJNzdoS0RVS3VDOVJpODZIS1JwOXQxYnFiaF9hVHJfdGlXTXZIWVVMWWtacFBpaGdJNk9BZGNnTQ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 12:18:32 GMT"
+    },
+    {
+      "headline": "AI agents organize \u201cwedding,\u201d write poetry in the latest instance of misbehavior - NPR",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVVrdy1nYkVyOW50bk9Gai1JZ3NqQTd0UnpJd0llbWdKb1hSUGxxYUN2YWF2VkFlRGJYdVduX0syNDJ6ems2ZHJfSWtPVTFIUWMwWHU1Um9VblIxR1QweWdUUjFScnpxSHRMaERqbFhfZEx5S2tnWWFabGlyS3JQMVJYYmRDYlFmMC1VSg?oc=5",
+      "published_at": "Tue, 22 Dec 2026 09:18:24 GMT"
+    },
+    {
+      "headline": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5",
+      "published_at": "Tue, 22 Dec 2026 14:38:17 GMT"
+    },
+    {
+      "headline": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa2p1MTZ3aHdNa2F2eXVWVGl6cDQ3SW12OXA3VUxNWjJJM1JPa1lSS3UtbDJXVE45ZTY5Mm1MWi0wZVBfeWxubXd2UU52d2hVbmpEQ3p0NExSWk1lSmFncjQtMXlNY3l6S01HbUNacHpUVlZLZGxacTE2cUVEU0ZONjl6WmVlWDVoMTBkMFA3NHNJQVJSOFBzM0VxWjhvLXc3Rk8tMlNDYWdKOWluZU5aX29MbFFUZTQ0VF96WmdHT3dabDlxd2JoMA?oc=5",
+      "published_at": "Mon, 21 Dec 2026 17:24:27 GMT"
+    },
+    {
+      "headline": "Andy Reid defends final field goal attempt, says Justin Tucker made a 70-yarder in warmups - NBC Sports",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ1FlSmFpblZ3WlNuME9BVjNVUUFVN1JxNVBRWFdZSlVMM280Y2dneUVqVXJmYXJpeGQ4b3E3V2ZqUGlSSFA4OGc4bGFtWktZdHZRRzExVi04eGhPZFc5MXFUeXByaDQxcXp3X2J4bFgteVJkZ3d5RE0tZDA1MlhkVjBXYzdWeXdSeFA5aHFJZmZXUXF0QnBieTRlU3FhUGhJODFjS2JJcmdpNlBSaWw4bkRrZFZXbnVfbTlqVEZlQU1hbjh0OTdncF9pNHJVYXlvOVlMUnhKbFhkRk9zazdxbjhvWTFQUQ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 13:11:09 GMT"
+    },
+    {
+      "headline": "First trailer for The Legend of Zelda movie released - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTHp5WW1CSndscnFINVV6NFRsNlBxSDQtQVlXOG9OcS14SEt0TmJmQ2pxVFJWWEhPSzloWE43clFDalYza1FZSmk5alJmUm8wZ29WQ2pqNEwxeC10UDNpRjQ2cFNEM0FBbThLMXdrTWNETE9WRktOUUtNcVlIbW5DZGYtTzAzNzRuWVQzcUw1b25KVjJEMjlDMXo2cVRFclE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 16:30:00 GMT"
+    },
+    {
+      "headline": "Olympian seeks more than $3M from Trump administration after failed Reflecting Pool case - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2JldEtHZGxSNkVyX1FrUGliV09ya2tzVWtVVXNfTThmbHlWRzJ0VVMwLXAzS3BUNVJxN3RtalhkNUMwVXJjQXpsZldRcV9RQ1VyWm03RW43WE5POGp2eWo0d014eWF6OW1PZkFzQXhGVWR6UUhyQ1JrS1dzZjVqUFltT0x5SHJIZ28xYzJseVRjQXpKX1dzXzVPTDRTbkhLU3fSAacBQVVfeXFMTkpMTnRMQjJndG92bEhlRjFyaFZvVE55WUNOd2tNSnJnUW1ZaTVGYVFjT0dSRXE3ckV5elBqb0F6OXFVdkVtNVlkTTRnRGJtMGJMUm5IMC1Gbm02eld5ejhsX2ZkR2tTZ0RJc2VNTjJqbURfb3F5eUtPaWFKNS1XLUpYbC1lZWlzMFB4Q3FvVTduU0RNV28ybUFfcHo4dWtjV3FEc3pGenc?oc=5",
+      "published_at": "Mon, 21 Dec 2026 19:07:00 GMT"
+    },
+    {
+      "headline": "Consumer confidence plunges in largest monthly drop since 2020 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1VOZUZ1VDBrZHpWbFpwcVFKLXRpeENxZ012VzBVUFVqS0dYME4xb21DMWNBbXpPNmVkdl9RT1dYenZia3c3S1pGbEhyQnJPbmROVDVwcFJUa3dNaHlkRjdkQTh1QzNrYWJUVk5KX0hHUVZGYjdUNFdFNFpEY3NQY3ZtS0R5Z3dOQ1N4cDAwQ3ZFQldrQmFScHI4dzhJZFJMTVcyRk5oUlFqdXRvYzNjQjdWUWgyYWZpaGFJ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 16:22:17 GMT"
+    },
+    {
+      "headline": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 18:27:12 GMT"
+    },
+    {
+      "headline": "MERS cases confirmed in China: Here\u2019s what you need to know - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX056a0dJbERMaC1YbDdST3hEbFJ2VUg0ekViSTVWMHBmR0RFWTl2bDk0RjNHWW1yd1JLTWdKM1NRNnM2RVhHalItbEczbGxyZmQ5TEtoLUQ0WEtWemNxaExqbGNJQzJsVGZtUi1CUU81Smx4djFUcjZ5c3dkMkRVTFZEdmFJdUU2dWlETHVWMXZSTFp1STVtV0s4bThOZDly0gGmAUFVX3lxTE9MSzVzY05MSW00alFvX0JuVUdSaG9JcHBBR01ZdFI1S2xYRThZLVFFVGstdUNQNmUtaFFYcVZwNFVZUEhPOXZ1bHlYenZ3LWVocnlKeGg1SWQ4N3VRUWw3MHJXVE0wMFRFLVEwTi1YZ0RvTHdkMGdodkU2SUF0dklLemJTOW1nTmU1ZDFBb3h2a29HTi14cC0xTXFaSC1fdGZWOFNyQnc?oc=5",
+      "published_at": "Tue, 22 Dec 2026 10:25:31 GMT"
+    },
+    {
+      "headline": "Kevin Durant's attorney rips Nike for 'improperly terminating a legend' - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVDJ3cVJ4Z09zbTIyazU2UGFlZ2dQclJsN1BqUnRuckRfbzRiSVA3WExhUlpNZC1UeE1CZFJ1aTZWY3lSNjhnNWJEVHl2WFpUZzJnLUl6cWVNNjZ5Q1JwdWdkMEV3MkVKZkZmb3QtN1VvNjNLNERQVk5EUVZmY1VKX2J4Z1U1azNkTFZkbXRkVVZFUWN3dWlINjZZRVdNUQ?oc=5",
+      "published_at": "Tue, 22 Dec 2026 17:55:00 GMT"
+    },
+    {
+      "headline": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSEZKZ2hGdnBoTlJxRWEwWVltWWc4R3BtMlpqUDA0cXVKWktKVE1NbjA4cUhweUpIa1RLVC12Wm1NWWR1cWkyNEJJRHk5eDVsNHpMSkZFM2hXWkU5SG5NdTZOdkUxdjEtLVVNRDl1V0hhLTJyZVU5WGU3QzI0M255dFU4OGU2WUxoT2RoRGFLN2tkazZZQ25PTmlQUlBHQTBhYVR3VzRzWlZTTkZUZFFSckFwd3hIMC1JNFNmQ1hpQWlyajNOcHlxQ1hn?oc=5",
+      "published_at": "Mon, 21 Dec 2026 20:10:34 GMT"
+    },
+    {
+      "headline": "Senate adjourns leaving vacancy on federal bench in Texas for new Democratic majority - The Texas Tribune",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmM2aHJxTVZHOTlBYXBpcE0xNkdQSktpZUZDRzhrLUJlQWROWllBRDViS2VCa1BfUjZ4dWJaSjN2TXVJd2pRSzE1dl9rcUVYT0k4clFtMVhkT0NsbWhMX3JXNW1yaGVGcXlMVlFhQk03TlRFX012RzdHYlB0RnRYVGhYSVRuVE9ROE9CU3dmUm9lYktqMTJaT0VEcFQ1ZGo3Z0QyalV3?oc=5",
+      "published_at": "Tue, 22 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "headline": "City of Austin sues Comptroller Don Huffines to stop rule change ending tax on streaming services - The Texas Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekRBYl80Sy01MWtsbmpVUGdmMTZZNWs4aS1QcWJUQ08zbV82WGlROTd0cXIwYmtBSXBXdHVVYjFCeXRhNlVwT211SDMxNkZBbGRFQVEtQmZwUzQ1blcyalBDSFVocjNKUFNJUmRjZmMyTjY2LWJzaDItT003T0w5aVhzZmZFYTItNldRMU9lRV9EeVFqN1RQSVlwQkpaMDdYaXc?oc=5",
+      "published_at": "Mon, 21 Dec 2026 20:22:14 GMT"
+    },
+    {
+      "headline": "NFL Power Rankings, Week 16: Panthers, Giants enter top 10; Steelers in free fall - NFL.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HTjhnTVBZT1NEekRCcGM0bWY2emMzajVpTlBuSU1iX25IWXZuanVwemJkb2JRVUhiSDJ6d0ZrcXI3dk9oSEZYWnlzSTR5R1pGZV92SkJNdTU3c0hxNkZiX19oUkUySFhaWUNPWWNVY0REZl9KcFE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 15:45:45 GMT"
+    },
+    {
+      "headline": "Memphis football player Xavier Miles dies after medical emergency at practice facility - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY2Jhbll3bHJjOXNRc2xkNjAyQTFGVk9NalpDNzljeU0wYVdvc042b3pYNmdCRnRRbkdhZ1hqbm50cFNKRGJpM0M5SXI4S2ZpeTlGRkQ2c0JPQmhkTk4wVktobE9rcG4zb2QwRmtGS1JUbjh5QkpUR2NyX2JuVHZsSW9ZSElNVVFGZERYd0VOdDd2ZlJCMUhETU9lRGJfSWlqODNnN294WE9GNHktdm9DQmRFcw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 17:54:49 GMT"
+    },
+    {
+      "headline": "NFL puts Ravens' Rashod Bateman on commissioner exempt list after indictment - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNk8yUmw1SzdCZjNaR0NaM1ZhalZZM05NTXlnV2pEYVdpT25IcUdVMzhoQi1GQ2trWE5XVkotVF9TN0JMRHVMb1FEMVM5WTRwdTN3a090Sy15SXZLRU9FUHBvMU5meFUtZlF5VXhfUnNtRW8ySXF3Wnk1LU1NdUU3REZkaGI1c2dTNHI5UXl6bnUxQ21NaklWeF9YWFMxbmMwNWc?oc=5",
+      "published_at": "Tue, 22 Dec 2026 16:23:00 GMT"
+    },
+    {
+      "headline": "Six members of Diego Maradona\u2019s medical team convicted over footballer\u2019s death - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQW4tOGlfRVgyeGpjRDNYRnl2M08yN2wxSWFpVVAyRDY2OWpueFo5ZWYxdTBuTTJlWE5MMElHdHliVlRLNzE0UHN5UFFoZzI5VXNfSjFLNVdheEtuTTRmSnJiZUI2NDBmRU1uQjlQUmtKOEpWRF9LaXZJV0Q5Y0dHWVZVdEo1SkxjbUk1LVNkX0s1M1BhMU1xZ19JTHRVbE1CUmtieldWdw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 18:19:00 GMT"
+    },
+    {
+      "headline": "Daniel Jones to start for Falcons on Sunday vs. Buccaneers - NBC Sports",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVVhGOVVfLV9mbU5pRnV3b0JzV0xrRks2eHdCN2NNUnV1ZkZiTVR4TmFmUXVUa1UwVHRvaE9hakprcmZidHJVWl9zUDRGUEpONk9CTUMwM0VNejVaOTlhOEtxdk5RVUFTQ2hSOU51WUdpT1FPOGRCOHlHaDhGemJrTnBEazlqelNPN3NsMnFVUi0zdU5INUtfbnNTdGJsQzlaLUNTcE1CYTJQb2txdTJpelBwWGJ5amVjN1Jj?oc=5",
+      "published_at": "Tue, 22 Dec 2026 16:35:17 GMT"
+    },
+    {
+      "headline": "2 SpaceX shares arrive in millions of Trump Accounts for children - NPR",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zQXNST2lzenF6bXJOd09JR3BacDZVYVI1ZU9RWE5Ra3RQbXdta3NwN2t5ZzE4cjVtdG1ubm1DWDRSOXFoX0VZVmItRllhbFd1YUp4WTBCcDdSYXRZN3JNcE1YNjNFVm5hQkliRVd0RmVDcHQxUUE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 07:19:02 GMT"
     },
     {
       "headline": "\u2018A historic and very powerful moment\u2019: Black women ascend Congress\u2019 leadership ranks - Politico",
@@ -337,254 +607,19 @@
       "published_at": "Mon, 21 Dec 2026 21:11:15 GMT"
     },
     {
-      "headline": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions - NPR",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RlUnlxeERHREwweGF2ZkNtQXJpYXZOc3BVTWZnY2FqbVZWQm9nczJpS3FORVNXLTJjTndHZXBhNWpRSldWM3JVTkY3MjRXUUhlelZaWHFQZ2d2b2dsWkRwR2dIbWxRaXRNd0x3RTVPWVhoaGgzR0IxT0N3QXlYTzc4YURVbEtXVFdhenZEaS1DZ0huTmRPd1RiSFlwd2ptUlRfaUI2d1V0NVhheFJr?oc=5",
-      "published_at": "Mon, 21 Dec 2026 12:00:25 GMT"
+      "headline": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3hxTXY1U2ZBN2tTOUtYZ0lCTHV4RWZpVDNhZ3pXNDBaeVFDV2ZrU3BBS1Q3al9uUDU5eHhsN0FoWlUyZ2JrS00yYjhadnpIMFk5TDlEcWJEYldCS0FWVkh1N09oOHBVR1pycGlJbmF4Rld3WFdCWDdlYUdHaGh1dlY0VjNYc0JERnR5aVowLW9CT1p6TFE1ejRRY19EbkpsZjhqS0RUWlNZYnJVWjE3a2JjeTVfZw?oc=5",
+      "published_at": "Tue, 22 Dec 2026 15:35:57 GMT"
     },
     {
-      "headline": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain - AP News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVlwR1ZuR1RHbFhST0d5N2RSRHpIc0NLWHM1S1hscVZfbFllczlhU1otMWo3UmVSN0JRQ1BaX2hIZkZ3Q1c0MUxFUWxUNzUxbHlobjdjWjY1ekR1U0d2Wm5objVNMDV6VEphUVc1NU5JbmlhMlJYZk1oWDc0NFplSE81M1AxakZNRGFwQW9RRHJ5ZjhRWkl5N3ZpTGEtb0gxYVctbA?oc=5",
-      "published_at": "Tue, 22 Dec 2026 05:01:00 GMT"
+      "headline": "Appeals court tosses Trump administration lawsuit challenging Peltola victory - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2tOekllZnlMYUV1ejBOaU43MWJjbmNiLUc1NXg4QXI1M0FobkYzTkYxMGg2YTJ1Mm5DeGJuLUJTUFRaWS10OEVDdlJOS0Z5ZHZvUXJOT01CbnFnR21QUGwwcUZOUHpjX0tTa1FpcURZZnBDdFQzUlJ3TXVwUTR5LTZSUDR4ZXZIbXZHSEdWRHlndU5O0gGaAUFVX3lxTE9WbE16TjNTOHJfcU55NVlzaHI4T0lLMmlMY2dtcXd4cXRPOVhXWG9XRVRwV05vdG5JdC14VmdYYTdmMFVnSU1XWkI1UGlnTlhnNnptRGFKTXlZZHZPVm9LcjA4Rm9wVFBTaUVuRGFGUlVwR1Z4dnJQNDhtR1hfVWNnaWpWN2tXc3JGX0NfS0NRTGlwNUJ0Wl9FcUE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 04:03:00 GMT"
     },
     {
-      "headline": "El Ni\u00f1o flooding raises a tough question: should communities move? - NPR",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXdEl6ampBVjFOd3hTbUpVa0dHRDJRMnRfeDlGcnU3QUhEb3NHbFFTVkhyZ0hNYWhsdEdsTkdMeWRob2dnSWxaeDVPMVpWcVVCd1BlVzhJNTQtb25TYjJNM0pmQ2lMRVdXZUZ6YXBub0RWN0cySW5OSjBCVE8?oc=5",
-      "published_at": "Mon, 21 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "headline": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General - UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YMEUtS1oxNU9CNDM0YVczN2g3V00zNFdWYm9kTUQ5bmRZM1l0YzBkZmk5d3BxZVg3VnFlVTVZT3Zlc2pfVEtoMUcwZ05mNFRmQXVFZGVqNA?oc=5",
-      "published_at": "Mon, 21 Dec 2026 21:14:19 GMT"
-    },
-    {
-      "headline": "Joanne Young tells court being raped by husband and strangers has left her \u2018broken\u2019 - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlZkRHNNYk1DeHJlUFFzeERwbE5sRlBfU0dMRlZhQ3Izb2U0Z1ZMQ0ptWWxEQnNSTU5oTXZmY3J3TlotWkdIRmN0Sks5NkVrMFhENG1jOFoxTDJndmt2WVl3MGt5M1VnYlFUTEY4Mi1Cc1hEbkVaVmRZY29VaGg2cWRrUG9uVXE5VWllMG95bkZET1ZzWU5pZVdyZU8?oc=5",
-      "published_at": "Tue, 22 Dec 2026 02:30:00 GMT"
-    },
-    {
-      "headline": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz - Axios",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XU0lpYW5CMXZUejNzNms4TVJKQl84SWhnTWVGRlVvMnV3Y2ZsLWZpNkk3a016S0R1X0haMWc4c2pJRFJrV3Bmc0JHbjJQYkE4OWtsdVdCUjUwY0NReWpaUER0TjVLY1U?oc=5",
-      "published_at": "Tue, 22 Dec 2026 00:44:09 GMT"
-    },
-    {
-      "headline": "Interior Dept. launches overhaul of Park Service and other public lands agencies - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNblJnV012Q21pcXZEZlpIQVA5TEFPVEtreHJyLW54dnpGNnk3ZHZpR3BjOFRnRTk4V2hZNnFpVHhZbjhJZzA0OTdvLUVGbFlBUU5Ia2JqYmpVd2JISllsemNLMlZZUTZRbzZLZFpPUkZzSUEzaktLVkVic0pGRDVIaWxGY0M1SndoVk5vVm85U2FZWGhMNWFqZ3RSMllkX1FBaWd6dlhBcTZNbWZnbTd5MFZZYWo1SHJRbzV2aHdaYWNCb2RySWt3aEJENWxMMnFL?oc=5",
-      "published_at": "Tue, 22 Dec 2026 04:12:18 GMT"
-    },
-    {
-      "headline": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA?oc=5",
-      "published_at": "Mon, 21 Dec 2026 21:47:00 GMT"
-    },
-    {
-      "headline": "Israel tightens minister\u2019s protection as he warns of \u2018Netanyahu\u2019s intifada\u2019 - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaFBBQkRQLXZqYUhCcW9NbW1jMVpDcDhUUUZwZDVSV3I3S3BOZkxpemxzR0g3R2psQnpHdU9pZmNIMS0wOG1WdUxTODF4ZHNlM1lvYXpBUkVrZzVGRXk5Y25QbE9MYVY3eEZxNDhKZ1JuUFpjVEcwbWhaNEljQVd1UFFjMndMVlduNXJQaU1hUjFvZktRVXJEUUU5dUw4NTVTU3JQQy1rd0ZqRVk2ckVDcWtqMXQ0MzJqWWlWNWN5ZEtVZHNGQXNHZg?oc=5",
-      "published_at": "Tue, 22 Dec 2026 02:30:00 GMT"
-    },
-    {
-      "headline": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle's airport - ABC7 Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2J2Q3JyaU40dzVrNEFpTHFfclJSdXhFQVdqZ2s0YkZUTXNiaWt3X0tlQjltOWZWWGMyZjdwTkl0eHdoZDN4VWVxbmFjdDlZYlRFUEhaM1lDZV9WcUhGSXNoSTBaaklTUUx3SWZHTGRsT04xOS0zS1pIa1NmM0xjd2hhbjRpVmtzQW1BNWVjbTZ5NG9MTk1kQW15Tzd0cVZG0gGmAUFVX3lxTFBLMldpS2J6YndZWENXUVUzdDh4NUxJYXNvbWlqMDBsMGFZOHV5RTdhWDN4eE9vSmtDLWVYN0IzOXdiQjl1QVBka1RzSkJiVW11YjR5SVFNci0ta05JbjU4VlBmdWExYVdFbzkzRllxd0Mxb0hvMzhZRGhsWjVhbnFiV0p0VkxITGJFV1BQLWhGNVQweVZmRlNpVnJYRmdnUER6Y3doT0E?oc=5",
-      "published_at": "Tue, 22 Dec 2026 02:49:16 GMT"
-    },
-    {
-      "headline": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence - PBS",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeG9BNGdFTlVacl9Ubl9DbnMwek9IYVZYdkZRYWM4YjFtN3Zab0hsWUt2WDZYVmJlYmRYNXgta2Q4ZmNseURvZW12X1Z5d01DQlpqcVZPRHEwZ0RsREdlRVZtbDBYcGxTM0Q1dWdqb0Z3anNkQWdSdmxFSHA4Q24xTUFQcXlsRl8wMFpVMzhpR2o2R2taeTVsWUNUeXl5dzU4SkxvUVVCU3YydnB5dmJzaVdaMm85OURKTENRWDlOaDJIM3VvaW5rRmpWR2xYbzRTZ0lr?oc=5",
-      "published_at": "Mon, 21 Dec 2026 20:34:04 GMT"
-    },
-    {
-      "headline": "As Trump floats invading Cuba, caution flags go up \u2014 including from Rubio - CNN",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iNmNka3BLZzNndXRtN0dKZVBCZTJ5OXBZcEx3NmJuQUJMNG1PUW10OFZkcmtHTC0zNDNEWW1TOUROSTE2UzBuZ1Robm1DdlNGYXFYNzlZY2tVS0trWmJoQ3FXMHNaVGpYQ3BHbFR0b3d6QQ?oc=5",
-      "published_at": "Mon, 21 Dec 2026 17:01:36 GMT"
-    },
-    {
-      "headline": "Trump administration would give childcare subsidies to some married stay-at-home parents - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRDdJQng5WEZxeXBtZ0dBWmZmRkUyak9OMWlwcVdkQ1BxNGVHV28zQVJLSUFPa29aXzQxZzMwNlBnZTB4U1U1Qzl4UXZzdEdYRFItVjZaenAyUGZqaVMzcWpiYTRTVTdDaW8wOXJkYU9ZTkVZZWlQM1FGMDVqOTNGaDBrQWM4Zkl3?oc=5",
-      "published_at": "Mon, 21 Dec 2026 20:00:43 GMT"
-    },
-    {
-      "headline": "US Senate fails to pass defence policy budget maybe breaking 65-year streak - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWFJTanZwRmh2cUJhZ3JjUmk2NWtDc3hqVWVQOS1zYW1CX09hcmhlOWszWTNaUHFCRTR2ZzlEa1RoY2x6Z2JadkFiRHRTZ2preVJVb000X2gySTlpRHNQZ0RybS1ZeldNV2VEbTRoYmVsQ1BJUkxfOHdhMmRNbFdlbTVJUlBXZDduMThfLWFnemx6NVJNeFA5T3cxSG5YMlR0WHRiaUcxc2VnVUtaM3FBRWZOREEySVNX0gG-AUFVX3lxTE1tQk5WbHZnYi0wYUl1ZHF4UnM3bW1rUWttd0dVbG1KVTM0dW5EZ3BhNnp2dDQ1X1N6RkQtbjM1X3g2UWpIdWZ3ZzQyMUE5Q3FNM1JaMTlOUEF2YlhDSm9mV1ZnRG9ucWhIU2VjRVhPMVBxXy1Pd1JLODFsQU54emNFZGhpVkZhd2NaN1ZLaEZtLTV6cXJPWktsYlBpcFA4WlRZWHd4bzZHR2V4cnFTM1IxRlNlNVVEZnN6OThfc3c?oc=5",
-      "published_at": "Sun, 20 Dec 2026 20:05:23 GMT"
-    },
-    {
-      "headline": "Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF - ESPN",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWtBaVYzZ0FHbkpOYThjZXhWdE9CaVNUSk5TNTNqdTdMcGRIaElNcU9hQnhpNnpEa2hDYkhlSHVQT0ZET0FIY3VUVVduUVdleHFkS0oxSHVUOVZZZ1Uwbk9GbmdzOTNYX2hIQlZJVVJVUVRsUGhEdVBMa0hTWnJjYlAxY3NCN0toblFaRnYxUXd2OEdGZW92VVRQNA?oc=5",
-      "published_at": "Tue, 22 Dec 2026 07:00:00 GMT"
-    },
-    {
-      "headline": "Huge mosaic found at \u2018world\u2019s first university\u2019 where Aristotle taught Alexander the Great - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOFBSOTdfUHRuZnVpamtLaXlaTFNEQXFBa3B3LXEzcXgwSi1ENFJtMnowUUljUHpIRTRpUDk0aXl0QnB1d0ZWeGlfdldvNG9qZWNZYXRuTnF2dEVrcXk0WDVqS19KRkVlZVZHUTRzR3pGS0VEa0dIUVlaZ3Z6NElqV0FBUHAyR0xYVEY0SktBSXFKOFE2ZHhDdmo5WnlGQTlGUjJKLTJOWWx1UWlrVU54d2FER2NQY3Mxd0hzY3BwZnhyUQ?oc=5",
-      "published_at": "Tue, 22 Dec 2026 11:21:00 GMT"
-    },
-    {
-      "headline": "Assassinated scientist led Iran's chemical weapons effort, sources say - Axios",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFZBeUdKNkNWUUJXcld3bE9ITkdNVHVtUjdxNTdNTHdFblJud19qOFNwdFpyWkZhdTFRRVB6bVZ0TTg3eUswRW5jUTdJNzdoS0RVS3VDOVJpODZIS1JwOXQxYnFiaF9hVHJfdGlXTXZIWVVMWWtacFBpaGdJNk9BZGNnTQ?oc=5",
-      "published_at": "Tue, 22 Dec 2026 02:17:57 GMT"
-    },
-    {
-      "headline": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent - CNN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzlZS3BlRUZSeTM1ZVlhRG55dkVyRHp0NFJmeFVSNjZLZkp5VF92dW11bW9jbTM1ZmhURXk1cXd3aURWYVFLX2xkaVpkMG15RlhsQkNxaExGOEViNlgzRXg5eWJySXFPUS1yNy1ndmNiUHBrRXdTMGJyMF8xcFEydExPcw?oc=5",
-      "published_at": "Mon, 21 Dec 2026 14:55:05 GMT"
-    },
-    {
-      "headline": "Russia\u2019s Crimea crisis: How is Ukraine striking the Kerch Bridge again? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWFfaWxpZVF2WUdHYkNBTmFZblRlOFI3ODhzNlhOTUVqOVhVSzl0UHVCWjNqQm9vdVJuOXVBQ3FlUzY5NHAyeWdXbzgwZ0VEdGRhcndYZ0FpZm45Vk5GakI4ak5ORWxIT3JMYXZzVndIV09wZGRRU3VHT1R4X25udWIyMFZBRnc3bWl2dFlxSDJwUWVvWDFRcWQ0YUbSAaIBQVVfeXFMT0Q2ZVNPRDYzRmZfYVREV2YxbGxjZHBkbU9QRFdvOUFjV2FNWGpsNTZtMlM5eUw1Yi00enlNRVFhZE1pa0Z4N01lc1RDRTFsRVVIWG9wNDlYdWFCUFd6MktlRjNwZEM5RXc1a0pXWGFiS2sxV0VMMHVnZmZaejZFNmlzUWdzWDJOUmxSbHNyX0I1OEpta3JYSUlVNW1jMzVmMFFR?oc=5",
-      "published_at": "Mon, 21 Dec 2026 16:47:27 GMT"
-    },
-    {
-      "headline": "AI agents organize \u201cwedding,\u201d write poetry in the latest instance of misbehavior - NPR",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVVrdy1nYkVyOW50bk9Gai1JZ3NqQTd0UnpJd0llbWdKb1hSUGxxYUN2YWF2VkFlRGJYdVduX0syNDJ6ems2ZHJfSWtPVTFIUWMwWHU1Um9VblIxR1QweWdUUjFScnpxSHRMaERqbFhfZEx5S2tnWWFabGlyS3JQMVJYYmRDYlFmMC1VSg?oc=5",
-      "published_at": "Tue, 22 Dec 2026 09:18:24 GMT"
-    },
-    {
-      "headline": "Anglo American mine\u2019s toxic spill into Chilean river creates environmental crisis - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2VScjd1Zl9iaHIxZjUwSmlJNWM2M1p2SDFpT29jelBxN0tPc283bTVKOGwwQWl0Y3V1Z3dmd1VqWHo3S1Y1WkRIUllxTkZfc0tTLV82VDloTVhobFZNanB6VVFHS1BVZ0JPd2hLNzlMcTlIc3gzZkVZc0FvRWJXUHJBMTFOdXFQTjFmTk1oUFllQ3YwNXNF?oc=5",
-      "published_at": "Mon, 21 Dec 2026 04:51:00 GMT"
-    },
-    {
-      "headline": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says - PBS",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa2p1MTZ3aHdNa2F2eXVWVGl6cDQ3SW12OXA3VUxNWjJJM1JPa1lSS3UtbDJXVE45ZTY5Mm1MWi0wZVBfeWxubXd2UU52d2hVbmpEQ3p0NExSWk1lSmFncjQtMXlNY3l6S01HbUNacHpUVlZLZGxacTE2cUVEU0ZONjl6WmVlWDVoMTBkMFA3NHNJQVJSOFBzM0VxWjhvLXc3Rk8tMlNDYWdKOWluZU5aX29MbFFUZTQ0VF96WmdHT3dabDlxd2JoMA?oc=5",
-      "published_at": "Mon, 21 Dec 2026 17:24:27 GMT"
-    },
-    {
-      "headline": "US revokes the visas of 9 individuals over alleged Chinese influence - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcE9GbjNtMmgtNEtjNU5YejdBSE9NSmZZUHFJVi1RNmxzd3dYRlZ0dFlIUUN3RFBSeGpzUkQ3VU15clhrSDh1dDZBSEd1R2JSQlJNNFc1bE5KeUU0cm1OMXpXbGNCemFJMEVZTVBMalFObTM4TzM1RmZKN0xLUmlCWVJzdVk0RU10NVczRjAtWHnSAZYBQVVfeXFMTjFVVVAzeGxxc0QzYzdyS1ZpdW1OclZhYlRtRHloU0FnVDlfbl9LWE5qcWR2UVZFRHprYXJBSGFUekNVbWFkNFhGajhWTVh5MVpueV9HRVJ1MVRyNzVDWk1peC1LbHZsT1daZi1xREZHaDBMTkF6WW1kUTJSRXNZNVJ5RUZMTF96WG40eWNCUFdxcThsZWl3?oc=5",
-      "published_at": "Tue, 22 Dec 2026 00:16:00 GMT"
-    },
-    {
-      "headline": "Upstate New York governments sue Trump over renaming Lake Ontario - PBS",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd01yUl9fMEJldUhkbUJPX0VhcWphNGVjeVhkRm8wYjlCOHhSU1JZcFZLeVEyX3R6OTRqQU9kV1NTR2Z2aHp0VmM1MDd6ZDdubVpqXzFOa1Q0WE1FQ3c3YnJIOEFCcmF0NDl5N3lFdkpZOEdOWmo0VGFWcEZPMEtTMWczbmppTjktS19rYVBoanRmOXpTWHJObTRaS1ZpZ0t5RE1TVGJB?oc=5",
-      "published_at": "Sun, 20 Dec 2026 17:02:06 GMT"
-    },
-    {
-      "headline": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole - AP News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVQtaE9BTTdFV1V3WFBGNG80ZDh4UzViMzFMMFI5d0toYmZkSUdhOEE5UXRTM09yc0lqcm5odGZTTmFKUDhEVnZKdXh4VVlUZHlHSHdZY25TNU55cmtva190WmdOUmJpenJ2eDNIMDQ0TmpGeWtycUxzSURGUUY2N2xMdVE0ZDl0SG95RmFNblBrU0xvNF9ET190SFJZMk94NzEwX1NkU1pZWFRLbWc0?oc=5",
-      "published_at": "Tue, 22 Dec 2026 04:57:00 GMT"
-    },
-    {
-      "headline": "From target lists to live targeting, ICE's intelligence expansion reshapes enforcement - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOelliTFBJNzFwUWF1UUdtZG84eldKT21TM3VxN0Z6R1A4ajh1dlVkazlpYmtGWFFGbnBxd1RyeGpyUU9EVDc5YllvOXhmZWNYYm9Vc2JlUU5WblJzTEtBRVhnVVVUVVBFTlZGWGpHaERnQk56aGt3bHQ4VFZpVnlqRkJibE9rR1hZQW1yMWFJYTJybFZsbzZaelhPYVVQTmpDRm80dFZkZmJuekFnLUtReTRuZ1dtNU5nTXBaNl9jV1Y2RkdXS0lFVQ?oc=5",
-      "published_at": "Mon, 21 Dec 2026 11:40:35 GMT"
-    },
-    {
-      "headline": "What US chip export controls will mean for Nvidia and the world - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd19rQTk1TnVLQlVYX0dFREFZb2M0Q1RxcGloYWsxR3hoYThjazFtWXBldXlTcUJ4RlF6RmhBVXB6TDJVU1dWYkNFMzFwY2RhWThEZXdoMDBWY1dDbzZ3TXYxbjQxQTBjbVpoc0VYUlhrQWZJMVFvSlI0TjBfZHo2OHBicS0?oc=5",
-      "published_at": "Tue, 22 Dec 2026 04:49:27 GMT"
-    },
-    {
-      "headline": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-      "published_at": "Tue, 22 Dec 2026 09:57:19 GMT"
-    },
-    {
-      "headline": "2 SpaceX shares arrive in millions of Trump Accounts for children - NPR",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zQXNST2lzenF6bXJOd09JR3BacDZVYVI1ZU9RWE5Ra3RQbXdta3NwN2t5ZzE4cjVtdG1ubm1DWDRSOXFoX0VZVmItRllhbFd1YUp4WTBCcDdSYXRZN3JNcE1YNjNFVm5hQkliRVd0RmVDcHQxUUE?oc=5",
-      "published_at": "Tue, 22 Dec 2026 07:19:02 GMT"
-    },
-    {
-      "headline": "Ex-Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage - AP News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmJmN0dvWWRBVlh4MHJmTmlSQVFBdWU0TGd6N1lwN0RhNGRub2hMT3BYQlhCOW9Ycm9jWS04RlVCd0RlSzVJOGtTVDBpeG1DcmRxMS05TjJPUURXTFdXRmxadjFWbFNrb3gzVUNzWUJoTWRDd1RqelNYZ2k5UzJfcElIY2tYeTZ3RXhtRXFjMVE0TVZQbVJwZF9ybVB3QjIxNDl3Ug?oc=5",
-      "published_at": "Mon, 21 Dec 2026 20:32:00 GMT"
-    },
-    {
-      "headline": "MERS cases confirmed in China: Here\u2019s what you need to know - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX056a0dJbERMaC1YbDdST3hEbFJ2VUg0ekViSTVWMHBmR0RFWTl2bDk0RjNHWW1yd1JLTWdKM1NRNnM2RVhHalItbEczbGxyZmQ5TEtoLUQ0WEtWemNxaExqbGNJQzJsVGZtUi1CUU81Smx4djFUcjZ5c3dkMkRVTFZEdmFJdUU2dWlETHVWMXZSTFp1STVtV0s4bThOZDly0gGmAUFVX3lxTE9MSzVzY05MSW00alFvX0JuVUdSaG9JcHBBR01ZdFI1S2xYRThZLVFFVGstdUNQNmUtaFFYcVZwNFVZUEhPOXZ1bHlYenZ3LWVocnlKeGg1SWQ4N3VRUWw3MHJXVE0wMFRFLVEwTi1YZ0RvTHdkMGdodkU2SUF0dklLemJTOW1nTmU1ZDFBb3h2a29HTi14cC0xTXFaSC1fdGZWOFNyQnc?oc=5",
-      "published_at": "Tue, 22 Dec 2026 10:25:31 GMT"
-    },
-    {
-      "headline": "'Tripledemic' of 3 surging viruses may complicate the holidays - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONUh0NzZTNnJhRVR2UmtqSUlKMHozV3pua19PMC1HZUduenZDdmlfcTdTZFJhZ01qNEh3RzJyOUk2Z2hHbU9mZTlkYnFSa0puQ0pUUjRLcHpaOHFHRjA1WFZUT2xFYUFYOTZSNHJhdlowd2hyM1NQMlN5aGttbGFaWDYxdVNvWm14ZGN0dUFzcnpYNzJXMTdjc3N0ZmFqZkFVMENJ?oc=5",
-      "published_at": "Mon, 21 Dec 2026 21:02:00 GMT"
-    },
-    {
-      "headline": "SpaceX launches Starship to orbit in latest test of world's most powerful rocket - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaXpPVy12bnIxMlFGb1l2T2huQzBKM1g3aGFjNWk4LXZxUGpBOGF4YWhoT0ltZ3B1bXJocUVYUzQyRElhdEFpLTVURS1USS1jR1dDV1VobVFrd24wbDJUcVlPcGhDZzFSSUlaUG9tSUxGbE54U09VQ1haSXFtSjhJeU5oTWU5SG8xYUR1OWRVVy1GcnJTLVkxUUpDc1h6RXBwUnBCNTJwcFYtQmQzTUE?oc=5",
-      "published_at": "Mon, 21 Dec 2026 21:23:00 GMT"
-    },
-    {
-      "headline": "Poland detains four suspected of Russia-linked arson plots - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVZ3VjJNakMxMFlRaVAyN0EyVjRFenVQSEJiYkt3WU5udE85N0JwQW9QUTRZZ1drNnJlRjEzR1JMWnRUN0pwbWpPM2pkanA5OWdlS0dBbTZfbUZhOWJ4YkNlNktSWGRpLUljdVJqVHcta053d1lmcmRDRnFqWHIzZzZucTZ5YVV1eWp0MlIwWUR3S3FfdFpoMFNVeDhMNkpJbkHSAacBQVVfeXFMUFhnMUNPQ1pVOENTZFNRME0xWUVlOWo1QVZNVHBidjF2RlAtOEc4WlM0cW5ZS0owX3dKTFJiMWlnemNRTW4yeEtCWGNFZ1owdnhReUFvc0Y4RmhIVkVmQWdrRDctTmdSSHNuUWE2cENlS2tYX3Bpdm1rNm8zNmRROXMwN0NmMnBnSnlBNFFiY0FScTVmR0xsRi04dnBNWUY2a0Z4Q0NDVm8?oc=5",
-      "published_at": "Tue, 22 Dec 2026 01:15:07 GMT"
-    },
-    {
-      "headline": "New York school district ignored decades of sexual harassment, state AG says - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTDhtRk1lak9KT0NzdGJjNDFsTk5qSXZHUmg4dVpIdXFyYU5IQnlnQWg4dDhYTWxMdF96d3hmeGwzam12aV9pUnFJWFg0cXY4LWtncUZrR2Jnb0NIMVlGdGs3ek5OZU9DUTFYVmZxSUFBMnpya2EwQWt6NjdFdlhVWjZvMjM2dGkxSV9lcDZtM2p6a2l5bnJYNmdOdkxFbVFTOGdWMXNqYVVvQXdmSDVZYUwxRE5fdkFkZlNYOTI2Q3QtZzg?oc=5",
-      "published_at": "Tue, 22 Dec 2026 07:44:59 GMT"
-    },
-    {
-      "headline": "Four Seasons frontman Frankie Valli\u2019s cause of death revealed - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQl9jd3dtRmZZd0Ztem5PaWRIa1Z1VlhSNTRTeEI0RnNHQUxiYkF0cVZVWmV0THNvTlRMejJsZ0NacGM5bnpiSFJsVXQtYUktZlVfQXpLbXYwUlJwZlJ5VV92Q2p3dUVRZnFTQURONEl0YVRRMlZxZ3k2YUd6aHgwdElzRUoxT2xzeVVlSGZYWncycUZMb2NyLVpOdUlTdw?oc=5",
-      "published_at": "Mon, 21 Dec 2026 21:45:23 GMT"
-    },
-    {
-      "headline": "Nike ends partnership with Kevin Durant, who points to investment in youth basketball league as inciting issue - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUmlIU1dBZjNYQ1VQMjlSTW9UMUwwU3VNdnI5U0VxQnFfOVF3VEgyMkV6NVVpci1YRDMtbF9oUFI0RTJwdE9KLWNiZXAzWEhYaEItaFExUHRGbXlYblpkbUtFdXZEeG5pSFQtMlh3anRRR0c3ZGs5VWxtZWJaVWtnUVFTd0Zvd0I1WGtxV25LZUVTamtCMjktY3lvekNpZlR1bGpRQTBLTWxiU2xBM0F3MTcwNUlCSjh2cktxRHVPM0s1ejVySElrX1NrVkkzaFYyRlBReFRBbGxkN1VnaXkxUk05dEZDSXZNVkdlN0ZtOXQxQms?oc=5",
-      "published_at": "Tue, 22 Dec 2026 02:53:00 GMT"
-    },
-    {
-      "headline": "On-the-ground mental health services lose funding in fallout from Newsom's ballot measure - CalMatters",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYnBXSG1CU2I2UFNHYkVvSFQtajVhTktxRUF0ZmFOMGhNdmZXeVJOem1wN0I0N1EtTjhOY3BVejBaNnZMdWRLWjZFcktPNTRIWDJONnREeHhPSGxjclFMSGljT0JDcHR5ZXB5WGx2Tng4QTd2cjN0UDkxYjBuYy1RWA?oc=5",
-      "published_at": "Mon, 21 Dec 2026 13:05:00 GMT"
-    },
-    {
-      "headline": "Trump administration loses another round in court battle over cuts to UC research grants - CalMatters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUEVYV1hqdnNXYkYyWTdhWW8zMnRLQVhycmxmM3dtaEJsWkVGaFFwSm9GVk1qLW5zSjN3UGNqbzlGM3pLMFhLRDRuR2txVFZrMHU2ZlpsbU1ZMHFtQVIzSHI2WmFURkNpRWV6bWNwVFF2QTloMURqUDlLQWp1a0dDRTljQjBQQkV5c1ExQ1BOLS1QR0RQT3FCOHRR?oc=5",
-      "published_at": "Sun, 20 Dec 2026 23:54:44 GMT"
-    },
-    {
-      "headline": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
-      "published_at": "Tue, 22 Dec 2026 06:06:54 GMT"
-    },
-    {
-      "headline": "Knicks burned by Cavs\u2019 deluge of 3s in tough loss without Jalen Brunson - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSlNncGVvX0RTbWtWejM2V3drZGkzbHR0UnYtdmRWenNjRVV6TlYtR0RWY1ZxSVV1Mk5ObUs1YUxrZXl4X1ctaXNSc2RhanZxVEhaLXJZdFFMY0p6aWpsOG1xOUJ1d04zcWoyeThxMkwtS0JEcVRJdUFaLTAwem9TWkVCWUFKLVBfX2I0MVFqM2FlNEFHSWt0UFZIa1AtcTIxbU9DZg?oc=5",
-      "published_at": "Tue, 22 Dec 2026 04:03:09 GMT"
-    },
-    {
-      "headline": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in - Axios",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmd3Z1l4eU5NRGZ1cmk4TmJ4eWhpM1BiVklVakttQjJxb3diN0RCX255bGlIYkl3SkJibS1Sekk3V0pvekFqcExBT0Q4U3NjYk1ZZGI1M0gzYU05bDN3YkU4T0VKQnliTE9tOWdTZ1RCalV5Q1NUazM3dEJZRElta0xvajY?oc=5",
-      "published_at": "Mon, 21 Dec 2026 19:54:01 GMT"
-    },
-    {
-      "headline": "Pope Leo makes new call for Vatican leaders to address abuse with transparency - CNN",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RTURHMWozQ0VnaU9pRE9rOWRKaGd3SlJhS0xZZk5fTTN0VURzWWRLVk5tTEVUakt4dHd1am9WZTlQQ2hXdUN4LVNhV2VCQlNvTGE3WWdqME1ZWmhTdE1vVVN4Yy13bWhVcmZxd0VHREU4Zw?oc=5",
-      "published_at": "Mon, 21 Dec 2026 10:39:36 GMT"
-    },
-    {
-      "headline": "Protect College Sports Act can't fix everything: Cap on foreign players bothers college basketball coaches - CBS Sports",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTXp0ZG1CdTVlelhyOC0wNTRlTlhTRFpKdFhucy1UNTZWMkE2WnVBSzJYc05YTWctZ3RpUHVvUklDSC14Y3BqWVd4MTNEM1htR0hnTzVxQWo5NzZNd19aNnFlbnphaHlqNE8zaUVQMXJzZlBFTVhQRjdEMFFOM0s0UXNLMFk4RkdQLWlyaW44angzQnpfclAwZGhOVEdUZXZjeDdLdTdJdkw1TVhfZWQ5WTQ2aGM5ejZJRmdhZ1dpcWlRdWk2ZWxQc1BsWTI?oc=5",
-      "published_at": "Mon, 21 Dec 2026 15:04:00 GMT"
-    },
-    {
-      "headline": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
-      "published_at": "Mon, 21 Dec 2026 21:04:10 GMT"
-    },
-    {
-      "headline": "City of Austin sues Comptroller Don Huffines to stop rule change ending tax on streaming services - The Texas Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekRBYl80Sy01MWtsbmpVUGdmMTZZNWs4aS1QcWJUQ08zbV82WGlROTd0cXIwYmtBSXBXdHVVYjFCeXRhNlVwT211SDMxNkZBbGRFQVEtQmZwUzQ1blcyalBDSFVocjNKUFNJUmRjZmMyTjY2LWJzaDItT003T0w5aVhzZmZFYTItNldRMU9lRV9EeVFqN1RQSVlwQkpaMDdYaXc?oc=5",
-      "published_at": "Mon, 21 Dec 2026 20:22:14 GMT"
-    },
-    {
-      "headline": "University of Southern California found liable in rankings scandal and ordered to pay around $25M - AP News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYVdZZ2wxZDVsWktPWi1PdnZNYmtOaHh5TnlSWl9JVlhVNndsbDgyU3Zma2l3QWNHdG5QdW5NbWUtUFJzM0tMeXBEa0JHMV9PYUhVRm1zWHhxWjlPSWJSSE9OOGlpM0hqTkpocTczZnlxVnU0TGVJTnoxa1lNVHpPZlAxbXNkX3BnRzNTWjRqUU95UmhHTlBTSG5NZWZfamc?oc=5",
-      "published_at": "Mon, 21 Dec 2026 22:50:00 GMT"
-    },
-    {
-      "headline": "Steelers Only Have One Way Out of Mike McCarthy Disaster - Sports Illustrated",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUnJMU0p1X0l1Y1Q4dW90UDQ5MUZoTHg2cWJkNUxXNFduaFJ1Y3BKMGg0T0tRT1hiZUloal9MRDFITnh1cWhBZFhxRC05cm5JOThMV3JtMkZJRlNxeGg0VGlPWGRMcW4xazRremxRdzVwMmZJT2NPSEdoZUtvLWdzdE9uRzd2al9BbTlqMjhzaGxVZUdZX3ROa2dtaDc?oc=5",
-      "published_at": "Mon, 21 Dec 2026 15:00:00 GMT"
-    },
-    {
-      "headline": "Timoth\u00e9e Chalamet\u2019s call for AI guardrails catches Democrats\u2019 attention - Politico",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMkdHeWtoZDF4UjRBb29MQ1k3R1A3QVBWTVlBa3lpWmxXVEdZZlJ5T2ZBUnVhMUMtanFIdk5ObHBuS3pCSHdLOGJQdUR6RllSR2xjVkxKUXNWcEpaU2F5XzZXMjR1RENUWFpqZEV6dWVDb3FfeXNYRTVfWFNhZU5VeDdDQzNybWVIaVpV?oc=5",
-      "published_at": "Mon, 21 Dec 2026 23:44:00 GMT"
-    },
-    {
-      "headline": "3 people survive U.S. strike on boat in Eastern Pacific - NPR",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb3NvOTZ5WnlDMjlZakVmYm9PN0NnUFBIQXl3MlRZMU5DeE1TSFdBbjhPYTRDc1NodmtSWi1OclVhcWd2dEVsY3BoVkp1RHl0WU5hd1c1Yjh4czNUZmJKOWx4SlBMRWViYnp2VVhFc21aekdtbDZqaTJzM3pMMFN6TzA4YXozV0VBZk9VU1VTR0VHek5mMktPY1FvVkMyTUpC?oc=5",
-      "published_at": "Mon, 21 Dec 2026 09:51:22 GMT"
+      "headline": "Moments after heartbreaking loss, Tennessee\u2019s QB delivered ultimate leadership moment - The Athletic - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1M0SGxDU2ZYMTZwcmJ6Tlh4bGgxd3pqaTlkd056c3ZoaU81QnhxZVZkaXZuSGVseEs1WXFfNGotRy1uUWNkdVVtRXpvSTdjNHdHeFI3QXNnODBQOXVHTkVRdXQtNmFURmFrOEt3VHJIdDVSZTlXOW56VldmUVZsMnJQa1JaemVITUlGNkxpZWh4TWhTN2xBdWRMMHJVQk1XMWxKbXJxTEFMT2c?oc=5",
+      "published_at": "Tue, 22 Dec 2026 14:39:38 GMT"
     }
   ]
 }
